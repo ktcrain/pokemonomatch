@@ -8,7 +8,7 @@ Let's use vite for the base with TypeScript.
 
 ## Output
 
-Play the [Demo](http://pokemonomatch.com/) at [PokeMonoMatch.com`](http://pokemonomatch.com/)
+Play the [Demo](https://pokemonomatch.com/) at [PokeMonoMatch.com](https://pokemonomatch.com/)
 
 ## Reference
 
@@ -16,9 +16,8 @@ Play the [Demo](http://pokemonomatch.com/) at [PokeMonoMatch.com`](http://pokemo
 * Pokémon Metadata [Pokémon types & type chart](https://pokemondb.net/type)
 * Audio/SFX from [Pokémon Showdown! battle simulator /audio/ - Showdown!](https://play.pokemonshowdown.com/audio/)
 
-## Notes
+## Deploy
 
-### CloudFront
+- Build + deploy: `npm run deploy`
+- Deploy existing `dist/` only: `npm run deploy:fast`
 
-* Distribution Domain: `dbzbm4j5gek4k.cloudfront.net`
-* S3 Origin: `pokemonomatch.s3.us-east-1.amazonaws.com`
