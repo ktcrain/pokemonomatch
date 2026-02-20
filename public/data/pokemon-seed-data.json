@@ -1,0 +1,119 @@
+{
+  "GAME_END_FACTS": {
+    "imgAlts": {
+      "pokemon": "Pokemon Number",
+      "weight": "Pokemon Weight",
+      "height": "Pokemon Height"
+    },
+    "typesAlt": {
+      "dark": "Dark",
+      "dragon": "Dragon",
+      "fire": "Fire",
+      "fighter": "Fighter",
+      "flying": "Flying",
+      "normal": "Normal",
+      "fairy": "Fairy",
+      "electric": "Electric",
+      "psychic": "Psychic",
+      "water": "Water",
+      "ground": "Ground",
+      "ghost": "Ghost"
+    },
+    "pokemons": {
+      "hydreigon": {
+        "Pkm": "#0635",
+        "name": "Hydreigon",
+        "height": "5’ 11”",
+        "weight": "352.7 lbs"
+      },
+      "dragonite": {
+        "height": "7’ 03”",
+        "weight": "463.0 lbs",
+        "name": "Dragonite",
+        "Pkm": "#0149"
+      },
+      "jigglypuff": {
+        "height": "1’ 08”",
+        "weight": "12.1 lbs",
+        "name": "Jigglypuff",
+        "Pkm": "#0039"
+      },
+      "pikachu": {
+        "height": "1’ 04”",
+        "name": "Pikachu",
+        "Pkm": "#0025",
+        "weight": "13.2 lbs"
+      },
+      "hatenna": {
+        "name": "Hatenna",
+        "weight": "7.5 lbs",
+        "Pkm": "#0856",
+        "height": "1’ 04”"
+      },
+      "rayquaza": {
+        "Pkm": "#0384",
+        "name": "Rayquaza",
+        "height": "23’ 00”",
+        "weight": "455.3 lbs"
+      },
+      "quagsire": {
+        "Pkm": "#0195",
+        "name": "Quagsire",
+        "height": "4’ 07”",
+        "weight": "165.3 lbs "
+      },
+      "drampa": {
+        "Pkm": "#0780",
+        "name": "Drampa",
+        "height": "9’ 10”",
+        "weight": "407.9 lbs"
+      },
+      "eevee": {
+        "Pkm": "#0133",
+        "name": "Eevee",
+        "height": "1’ 00”",
+        "weight": "14.3 lbs"
+      },
+      "roaringmoon": {
+        "Pkm": "#1005",
+        "name": "Roaring Moon",
+        "height": "6’ 07”",
+        "weight": "837.8 lbs"
+      },
+      "koraidon": {
+        "Pkm": "#1007",
+        "name": "Koraidon",
+        "height": "8’ 02”",
+        "weight": "668.0 lbs"
+      },
+      "charizard": {
+        "Pkm": "#0006",
+        "name": "Charizard",
+        "height": "5’ 07”",
+        "weight": "199.5 lbs "
+      },
+      "miraidon": {
+        "Pkm": "#1008",
+        "name": "Miraidon",
+        "height": "11’ 06”",
+        "weight": "529.1 lbs"
+      },
+      "umbreon": {
+        "Pkm": "#0197",
+        "name": "Umbreon",
+        "height": "3’ 03”",
+        "weight": "59.5 lbs"
+      },
+      "dragapult": {
+        "Pkm": "#0887",
+        "name": "Dragapult",
+        "height": "9’ 10",
+        "weight": "110.2 lbs"
+      }
+    },
+    "backButton": {
+      "label": "Back",
+      "ariaLabel": "Back"
+    }
+  }
+}
