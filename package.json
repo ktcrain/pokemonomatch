@@ -8,7 +8,8 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "deploy": "npm run build && aws s3 sync dist s3://pokemonomatch --delete && aws cloudfront create-invalidation --distribution-id EY0Q7KWDYS463 --paths \"/*\"",
-    "deploy:fast": "aws s3 sync dist s3://pokemonomatch --delete && aws cloudfront create-invalidation --distribution-id EY0Q7KWDYS463 --paths \"/*\""
+    "deploy:fast": "aws s3 sync dist s3://pokemonomatch --delete && aws cloudfront create-invalidation --distribution-id EY0Q7KWDYS463 --paths \"/*\"",
+    "build:db": "node scripts/build-pokemon-db.mjs"
   },
   "devDependencies": {
     "typescript": "~5.9.3",

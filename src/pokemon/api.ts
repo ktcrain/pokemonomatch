@@ -1,10 +1,61 @@
 /**
  * PokéAPI client with in-memory caching.
+ * Prefers local pokemon-db.json for speed; falls back to live PokéAPI.
  */
 
 import type { PokemonSummary, PokemonTypeName, PokemonListItem } from "./types";
 
 const BASE = "https://pokeapi.co/api/v2";
+
+// ── Local DB ─────────────────────────────────────────────────────────────────
+// Loaded once on first use from public/data/pokemon-db.json.
+// Maps id → PokemonSummary-compatible shape with local image paths.
+interface LocalEntry {
+  id: number;
+  name: string;
+  label: string;
+  types: string[];
+  height: number;
+  weight: number;
+  img: string;
+  cry: string | null;
+}
+
+let localDb: Record<string, LocalEntry> | null = null;
+let localDbPromise: Promise<Record<string, LocalEntry>> | null = null;
+
+function getLocalDb(): Promise<Record<string, LocalEntry>> {
+  if (localDb) return Promise.resolve(localDb);
+  if (localDbPromise) return localDbPromise;
+  localDbPromise = fetch("/data/pokemon-db.json")
+    .then((r) => r.json())
+    .then((data) => {
+      localDb = data as Record<string, LocalEntry>;
+      return localDb;
+    })
+    .catch(() => {
+      localDb = {};
+      return localDb;
+    });
+  return localDbPromise;
+}
+
+function localToSummary(entry: LocalEntry): PokemonSummary {
+  return {
+    id: entry.id,
+    name: entry.name,
+    sprites: {
+      front_default: entry.img,
+      other: {
+        "official-artwork": { front_default: entry.img },
+      },
+    },
+    types: entry.types.map((name, slot) => ({
+      slot,
+      type: { name, url: "" },
+    })),
+  };
+}
 
 // ── Cache ────────────────────────────────────────────────────────────────────
 const pokemonCache = new Map<number, PokemonSummary>();
@@ -27,9 +78,15 @@ function spriteUrl(p: PokemonSummary): string {
 
 // ── Public API ───────────────────────────────────────────────────────────────
 
-/** Fetch a single Pokémon by id (1-based). */
+/** Fetch a single Pokémon by id (1-based). Uses local DB when available. */
 export async function fetchPokemon(id: number): Promise<PokemonSummary> {
   if (pokemonCache.has(id)) return pokemonCache.get(id)!;
+  const db = await getLocalDb();
+  if (db[id]) {
+    const summary = localToSummary(db[id]);
+    pokemonCache.set(id, summary);
+    return summary;
+  }
   const res = await fetch(`${BASE}/pokemon/${id}`);
   if (!res.ok) throw new Error(`PokéAPI ${res.status}: pokemon/${id}`);
   const data: PokemonSummary = await res.json();
