@@ -27,7 +27,25 @@ export function createGeneratorForm(onGenerate: OnGenerate): HTMLElement {
   h2.textContent = "Configure Your Pokémon Dobble Deck";
   wrap.appendChild(h2);
 
-  // ── Order ──────────────────────────────────────────────────────────────────
+  // ── Surprise Me ────────────────────────────────────────────────────────────
+  const surpriseRow = document.createElement("div");
+  surpriseRow.className = "surprise-row";
+  const surpriseBtn = document.createElement("button");
+  surpriseBtn.type = "button";
+  surpriseBtn.className = "btn-surprise";
+  surpriseBtn.innerHTML = "🎲 Surprise Me!";
+  const surpriseHint = document.createElement("span");
+  surpriseHint.className = "surprise-hint";
+  surpriseHint.textContent = "n=7 · 2 random types · all generations";
+  surpriseRow.appendChild(surpriseBtn);
+  surpriseRow.appendChild(surpriseHint);
+  wrap.appendChild(surpriseRow);
+
+  const divider = document.createElement("div");
+  divider.className = "form-divider";
+  divider.innerHTML = "<span>or configure manually</span>";
+  wrap.appendChild(divider);
+
   const orderGroup = formGroup("Deck Order (n)");
   const orderDesc = document.createElement("p");
   orderDesc.className = "field-hint";
@@ -126,6 +144,29 @@ export function createGeneratorForm(onGenerate: OnGenerate): HTMLElement {
   });
   wrap.appendChild(btn);
 
+  // ── Surprise Me wiring ─────────────────────────────────────────────────────
+  surpriseBtn.addEventListener("click", () => {
+    const values = buildSurprise();
+
+    // Reflect the chosen types in the UI
+    uncheckAll(inclGrid, "incl");
+    for (const t of values.includeTypes) {
+      const cb = inclGrid.querySelector<HTMLInputElement>(
+        `input[name="incl"][value="${t}"]`,
+      );
+      if (cb) cb.checked = true;
+    }
+
+    // Set order to 7
+    orderSelect.value = "7";
+    updateOrderDesc();
+
+    // Update hint to show what was picked
+    surpriseHint.textContent = `n=7 · ${values.includeTypes.join(" + ")} · all generations`;
+
+    onGenerate(values);
+  });
+
   return wrap;
 }
 
@@ -168,4 +209,28 @@ function checkedValues<T extends string>(
       `input[name="${name}"]:checked`,
     ),
   ].map((el) => el.value as T);
+}
+
+function uncheckAll(container: HTMLElement, name: string): void {
+  container
+    .querySelectorAll<HTMLInputElement>(`input[name="${name}"]`)
+    .forEach((cb) => (cb.checked = false));
+}
+
+/**
+ * Build a "Surprise Me" configuration:
+ *   - Fixed order n=7 (standard Dobble: 57 cards, 8 symbols)
+ *   - 2 randomly chosen Pokémon types  (enough pool, thematic coherence)
+ *   - All generations, no exclusions
+ */
+function buildSurprise(): FormValues {
+  const shuffled = [...ALL_TYPES].sort(() => Math.random() - 0.5);
+  const includeTypes = shuffled.slice(0, 2) as PokemonTypeName[];
+  return {
+    order: 7,
+    includeTypes,
+    excludeTypes: [],
+    generations: [],
+    excludeNames: "",
+  };
 }

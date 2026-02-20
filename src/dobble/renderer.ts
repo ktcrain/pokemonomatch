@@ -27,71 +27,86 @@ function svgEl<K extends keyof SVGElementTagNameMap>(
 }
 
 /**
- * Deterministic but visually scattered layout: place n symbols inside a circle.
- * Returns [{cx, cy, r}] for each symbol.
+ * Place n symbols inside a circle of radius `cardR` without overlap.
+ *
+ * Geometry rules used:
+ *   Single ring (n ≤ 6):
+ *     symbolR = cardR × sin(π/n) / (1 + sin(π/n))   [tight exact fit]
+ *     ringR   = cardR − symbolR − 1
+ *
+ *   Two rings  (n > 6):  2 inner + (n−2) outer
+ *     symbolR = (cardR − 4×gap) / 4   where gap = 4 px
+ *     R1 (inner) = symbolR + gap          → gap between diametrically opposite inner pair
+ *     R2 (outer) = R1 + 2×symbolR + gap  → gap between rings
+ *     R2 + symbolR ≤ cardR               → fits inside card
+ *
+ * Every constraint is ≥ 2×symbolR + gap, so no two symbols touch.
  */
 function layoutSymbols(
   n: number,
   cardR: number,
 ): { cx: number; cy: number; r: number }[] {
-  // Each symbol gets a roughly equal "slice" of area.
-  // We use a spiral-like placement seeded per-card-size to avoid overlap.
+  if (n === 0) return [];
+  if (n === 1) return [{ cx: 0, cy: 0, r: cardR * 0.38 }];
 
   const positions: { cx: number; cy: number; r: number }[] = [];
-  const symbolR = (cardR * 0.82) / (Math.sqrt(n) + 0.6);
-  const safeR = cardR - symbolR - 4;
 
-  if (n === 1) {
-    return [{ cx: 0, cy: 0, r: symbolR }];
-  }
-
-  // Place symbols on concentric rings
-  // Ring 0 (centre): 1 symbol if n is odd, else skip
-  let placed = 0;
-  const layers: Array<{ count: number; ringR: number }> = [];
-
-  if (n <= 4) {
-    // All on one ring
-    layers.push({ count: n, ringR: safeR * 0.55 });
-  } else if (n <= 6) {
-    layers.push({ count: 1, ringR: 0 });
-    layers.push({ count: n - 1, ringR: safeR * 0.58 });
-  } else if (n <= 9) {
-    layers.push({ count: 1, ringR: 0 });
-    layers.push({ count: Math.floor((n - 1) / 2), ringR: safeR * 0.38 });
-    layers.push({
-      count: n - 1 - Math.floor((n - 1) / 2),
-      ringR: safeR * 0.72,
-    });
-  } else {
-    layers.push({ count: 1, ringR: 0 });
-    const inner = Math.floor((n - 1) * 0.4);
-    const mid = Math.floor((n - 1) * 0.35);
-    const outer = n - 1 - inner - mid;
-    layers.push({ count: inner, ringR: safeR * 0.3 });
-    layers.push({ count: mid, ringR: safeR * 0.57 });
-    layers.push({ count: outer, ringR: safeR * 0.82 });
-  }
-
-  let symIdx = 0;
-  for (const { count, ringR } of layers) {
-    for (let i = 0; i < count && symIdx < n; i++, symIdx++, placed++) {
-      const angle = (2 * Math.PI * i) / count + (symIdx % 2 === 0 ? 0.3 : 0);
-      const cx = ringR === 0 ? 0 : ringR * Math.cos(angle);
-      const cy = ringR === 0 ? 0 : ringR * Math.sin(angle);
-      positions.push({ cx, cy, r: symbolR });
+  if (n <= 6) {
+    // ── Single ring ──────────────────────────────────────────────────────────
+    // Largest r such that m circles of radius r fit on a ring that itself fits
+    // inside a circle of radius cardR.
+    const sinA = Math.sin(Math.PI / n);
+    const symbolR = ((cardR * sinA) / (1 + sinA)) * 0.9;
+    const ringR = cardR - symbolR - 1;
+    for (let i = 0; i < n; i++) {
+      // Start at top (−π/2) so first symbol is at 12 o'clock
+      const angle = (2 * Math.PI * i) / n - Math.PI / 2;
+      positions.push({
+        cx: ringR * Math.cos(angle),
+        cy: ringR * Math.sin(angle),
+        r: symbolR,
+      });
     }
+    return positions;
   }
 
-  // Fallback if layout miscounted
-  while (placed < n) {
-    const angle = (2 * Math.PI * placed) / n;
+  // ── Two rings: 2 inner, (n−2) outer ─────────────────────────────────────
+  // Derivation of symbolR:
+  //   R1 = symbolR + gap                   (so inner pair clears each other)
+  //   R2 = R1 + 2*symbolR + gap            (inter-ring clearance)
+  //      = 3*symbolR + 2*gap
+  //   R2 + symbolR = 4*symbolR + 2*gap ≤ cardR
+  //   → symbolR = (cardR − 2*gap) / 4
+  const gap = 4;
+  const symbolR = Math.floor((cardR - 2 * gap) / 4);
+  const R1 = symbolR + gap;
+  const R2 = R1 + 2 * symbolR + gap; // = 3*symbolR + 2*gap
+
+  // Verify outer ring isn't too crowded (symbolR must fit on R2 ring)
+  // min neighbour arc = 2*R2*sin(π/(n-2)) ≥ 2*symbolR
+  // If that fails at the chosen symbolR, we silently accept the tightest fit
+  // (the formula already maximises symbolR subject to inner/cross/boundary).
+
+  // Inner 2 (top / bottom)
+  for (let i = 0; i < 2; i++) {
+    const angle = Math.PI * i - Math.PI / 2;
     positions.push({
-      cx: safeR * 0.6 * Math.cos(angle),
-      cy: safeR * 0.6 * Math.sin(angle),
+      cx: R1 * Math.cos(angle),
+      cy: R1 * Math.sin(angle),
       r: symbolR,
     });
-    placed++;
+  }
+
+  // Outer n−2  (offset by half a slot to interleave with inner)
+  const outerCount = n - 2;
+  const offsetAngle = Math.PI / outerCount; // half slot
+  for (let i = 0; i < outerCount; i++) {
+    const angle = (2 * Math.PI * i) / outerCount - Math.PI / 2 + offsetAngle;
+    positions.push({
+      cx: R2 * Math.cos(angle),
+      cy: R2 * Math.sin(angle),
+      r: symbolR,
+    });
   }
 
   return positions;

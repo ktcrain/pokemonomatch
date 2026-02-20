@@ -1,0 +1,4102 @@
+{
+  "1": {
+    "name": "bulbasaur",
+    "cry": "bulbasaur.mp3"
+  },
+  "2": {
+    "name": "ivysaur",
+    "cry": "ivysaur.mp3"
+  },
+  "3": {
+    "name": "venusaur",
+    "cry": "venusaur.mp3"
+  },
+  "4": {
+    "name": "charmander",
+    "cry": "charmander.mp3"
+  },
+  "5": {
+    "name": "charmeleon",
+    "cry": "charmeleon.mp3"
+  },
+  "6": {
+    "name": "charizard",
+    "cry": "charizard.mp3"
+  },
+  "7": {
+    "name": "squirtle",
+    "cry": "squirtle.mp3"
+  },
+  "8": {
+    "name": "wartortle",
+    "cry": "wartortle.mp3"
+  },
+  "9": {
+    "name": "blastoise",
+    "cry": "blastoise.mp3"
+  },
+  "10": {
+    "name": "caterpie",
+    "cry": "caterpie.mp3"
+  },
+  "11": {
+    "name": "metapod",
+    "cry": "metapod.mp3"
+  },
+  "12": {
+    "name": "butterfree",
+    "cry": "butterfree.mp3"
+  },
+  "13": {
+    "name": "weedle",
+    "cry": "weedle.mp3"
+  },
+  "14": {
+    "name": "kakuna",
+    "cry": "kakuna.mp3"
+  },
+  "15": {
+    "name": "beedrill",
+    "cry": "beedrill.mp3"
+  },
+  "16": {
+    "name": "pidgey",
+    "cry": "pidgey.mp3"
+  },
+  "17": {
+    "name": "pidgeotto",
+    "cry": "pidgeotto.mp3"
+  },
+  "18": {
+    "name": "pidgeot",
+    "cry": "pidgeot.mp3"
+  },
+  "19": {
+    "name": "rattata",
+    "cry": "rattata.mp3"
+  },
+  "20": {
+    "name": "raticate",
+    "cry": "raticate.mp3"
+  },
+  "21": {
+    "name": "spearow",
+    "cry": "spearow.mp3"
+  },
+  "22": {
+    "name": "fearow",
+    "cry": "fearow.mp3"
+  },
+  "23": {
+    "name": "ekans",
+    "cry": "ekans.mp3"
+  },
+  "24": {
+    "name": "arbok",
+    "cry": "arbok.mp3"
+  },
+  "25": {
+    "name": "pikachu",
+    "cry": "pikachu.mp3"
+  },
+  "26": {
+    "name": "raichu",
+    "cry": "raichu.mp3"
+  },
+  "27": {
+    "name": "sandshrew",
+    "cry": "sandshrew.mp3"
+  },
+  "28": {
+    "name": "sandslash",
+    "cry": "sandslash.mp3"
+  },
+  "29": {
+    "name": "nidoran-f",
+    "cry": "nidoranf.mp3"
+  },
+  "30": {
+    "name": "nidorina",
+    "cry": "nidorina.mp3"
+  },
+  "31": {
+    "name": "nidoqueen",
+    "cry": "nidoqueen.mp3"
+  },
+  "32": {
+    "name": "nidoran-m",
+    "cry": "nidoranm.mp3"
+  },
+  "33": {
+    "name": "nidorino",
+    "cry": "nidorino.mp3"
+  },
+  "34": {
+    "name": "nidoking",
+    "cry": "nidoking.mp3"
+  },
+  "35": {
+    "name": "clefairy",
+    "cry": "clefairy.mp3"
+  },
+  "36": {
+    "name": "clefable",
+    "cry": "clefable.mp3"
+  },
+  "37": {
+    "name": "vulpix",
+    "cry": "vulpix.mp3"
+  },
+  "38": {
+    "name": "ninetales",
+    "cry": "ninetales.mp3"
+  },
+  "39": {
+    "name": "jigglypuff",
+    "cry": "jigglypuff.mp3"
+  },
+  "40": {
+    "name": "wigglytuff",
+    "cry": "wigglytuff.mp3"
+  },
+  "41": {
+    "name": "zubat",
+    "cry": "zubat.mp3"
+  },
+  "42": {
+    "name": "golbat",
+    "cry": "golbat.mp3"
+  },
+  "43": {
+    "name": "oddish",
+    "cry": "oddish.mp3"
+  },
+  "44": {
+    "name": "gloom",
+    "cry": "gloom.mp3"
+  },
+  "45": {
+    "name": "vileplume",
+    "cry": "vileplume.mp3"
+  },
+  "46": {
+    "name": "paras",
+    "cry": "paras.mp3"
+  },
+  "47": {
+    "name": "parasect",
+    "cry": "parasect.mp3"
+  },
+  "48": {
+    "name": "venonat",
+    "cry": "venonat.mp3"
+  },
+  "49": {
+    "name": "venomoth",
+    "cry": "venomoth.mp3"
+  },
+  "50": {
+    "name": "diglett",
+    "cry": "diglett.mp3"
+  },
+  "51": {
+    "name": "dugtrio",
+    "cry": "dugtrio.mp3"
+  },
+  "52": {
+    "name": "meowth",
+    "cry": "meowth.mp3"
+  },
+  "53": {
+    "name": "persian",
+    "cry": "persian.mp3"
+  },
+  "54": {
+    "name": "psyduck",
+    "cry": "psyduck.mp3"
+  },
+  "55": {
+    "name": "golduck",
+    "cry": "golduck.mp3"
+  },
+  "56": {
+    "name": "mankey",
+    "cry": "mankey.mp3"
+  },
+  "57": {
+    "name": "primeape",
+    "cry": "primeape.mp3"
+  },
+  "58": {
+    "name": "growlithe",
+    "cry": "growlithe.mp3"
+  },
+  "59": {
+    "name": "arcanine",
+    "cry": "arcanine.mp3"
+  },
+  "60": {
+    "name": "poliwag",
+    "cry": "poliwag.mp3"
+  },
+  "61": {
+    "name": "poliwhirl",
+    "cry": "poliwhirl.mp3"
+  },
+  "62": {
+    "name": "poliwrath",
+    "cry": "poliwrath.mp3"
+  },
+  "63": {
+    "name": "abra",
+    "cry": "abra.mp3"
+  },
+  "64": {
+    "name": "kadabra",
+    "cry": "kadabra.mp3"
+  },
+  "65": {
+    "name": "alakazam",
+    "cry": "alakazam.mp3"
+  },
+  "66": {
+    "name": "machop",
+    "cry": "machop.mp3"
+  },
+  "67": {
+    "name": "machoke",
+    "cry": "machoke.mp3"
+  },
+  "68": {
+    "name": "machamp",
+    "cry": "machamp.mp3"
+  },
+  "69": {
+    "name": "bellsprout",
+    "cry": "bellsprout.mp3"
+  },
+  "70": {
+    "name": "weepinbell",
+    "cry": "weepinbell.mp3"
+  },
+  "71": {
+    "name": "victreebel",
+    "cry": "victreebel.mp3"
+  },
+  "72": {
+    "name": "tentacool",
+    "cry": "tentacool.mp3"
+  },
+  "73": {
+    "name": "tentacruel",
+    "cry": "tentacruel.mp3"
+  },
+  "74": {
+    "name": "geodude",
+    "cry": "geodude.mp3"
+  },
+  "75": {
+    "name": "graveler",
+    "cry": "graveler.mp3"
+  },
+  "76": {
+    "name": "golem",
+    "cry": "golem.mp3"
+  },
+  "77": {
+    "name": "ponyta",
+    "cry": "ponyta.mp3"
+  },
+  "78": {
+    "name": "rapidash",
+    "cry": "rapidash.mp3"
+  },
+  "79": {
+    "name": "slowpoke",
+    "cry": "slowpoke.mp3"
+  },
+  "80": {
+    "name": "slowbro",
+    "cry": "slowbro.mp3"
+  },
+  "81": {
+    "name": "magnemite",
+    "cry": "magnemite.mp3"
+  },
+  "82": {
+    "name": "magneton",
+    "cry": "magneton.mp3"
+  },
+  "83": {
+    "name": "farfetchd",
+    "cry": "farfetchd.mp3"
+  },
+  "84": {
+    "name": "doduo",
+    "cry": "doduo.mp3"
+  },
+  "85": {
+    "name": "dodrio",
+    "cry": "dodrio.mp3"
+  },
+  "86": {
+    "name": "seel",
+    "cry": "seel.mp3"
+  },
+  "87": {
+    "name": "dewgong",
+    "cry": "dewgong.mp3"
+  },
+  "88": {
+    "name": "grimer",
+    "cry": "grimer.mp3"
+  },
+  "89": {
+    "name": "muk",
+    "cry": "muk.mp3"
+  },
+  "90": {
+    "name": "shellder",
+    "cry": "shellder.mp3"
+  },
+  "91": {
+    "name": "cloyster",
+    "cry": "cloyster.mp3"
+  },
+  "92": {
+    "name": "gastly",
+    "cry": "gastly.mp3"
+  },
+  "93": {
+    "name": "haunter",
+    "cry": "haunter.mp3"
+  },
+  "94": {
+    "name": "gengar",
+    "cry": "gengar.mp3"
+  },
+  "95": {
+    "name": "onix",
+    "cry": "onix.mp3"
+  },
+  "96": {
+    "name": "drowzee",
+    "cry": "drowzee.mp3"
+  },
+  "97": {
+    "name": "hypno",
+    "cry": "hypno.mp3"
+  },
+  "98": {
+    "name": "krabby",
+    "cry": "krabby.mp3"
+  },
+  "99": {
+    "name": "kingler",
+    "cry": "kingler.mp3"
+  },
+  "100": {
+    "name": "voltorb",
+    "cry": "voltorb.mp3"
+  },
+  "101": {
+    "name": "electrode",
+    "cry": "electrode.mp3"
+  },
+  "102": {
+    "name": "exeggcute",
+    "cry": "exeggcute.mp3"
+  },
+  "103": {
+    "name": "exeggutor",
+    "cry": "exeggutor.mp3"
+  },
+  "104": {
+    "name": "cubone",
+    "cry": "cubone.mp3"
+  },
+  "105": {
+    "name": "marowak",
+    "cry": "marowak.mp3"
+  },
+  "106": {
+    "name": "hitmonlee",
+    "cry": "hitmonlee.mp3"
+  },
+  "107": {
+    "name": "hitmonchan",
+    "cry": "hitmonchan.mp3"
+  },
+  "108": {
+    "name": "lickitung",
+    "cry": "lickitung.mp3"
+  },
+  "109": {
+    "name": "koffing",
+    "cry": "koffing.mp3"
+  },
+  "110": {
+    "name": "weezing",
+    "cry": "weezing.mp3"
+  },
+  "111": {
+    "name": "rhyhorn",
+    "cry": "rhyhorn.mp3"
+  },
+  "112": {
+    "name": "rhydon",
+    "cry": "rhydon.mp3"
+  },
+  "113": {
+    "name": "chansey",
+    "cry": "chansey.mp3"
+  },
+  "114": {
+    "name": "tangela",
+    "cry": "tangela.mp3"
+  },
+  "115": {
+    "name": "kangaskhan",
+    "cry": "kangaskhan.mp3"
+  },
+  "116": {
+    "name": "horsea",
+    "cry": "horsea.mp3"
+  },
+  "117": {
+    "name": "seadra",
+    "cry": "seadra.mp3"
+  },
+  "118": {
+    "name": "goldeen",
+    "cry": "goldeen.mp3"
+  },
+  "119": {
+    "name": "seaking",
+    "cry": "seaking.mp3"
+  },
+  "120": {
+    "name": "staryu",
+    "cry": "staryu.mp3"
+  },
+  "121": {
+    "name": "starmie",
+    "cry": "starmie.mp3"
+  },
+  "122": {
+    "name": "mr-mime",
+    "cry": "mrmime.mp3"
+  },
+  "123": {
+    "name": "scyther",
+    "cry": "scyther.mp3"
+  },
+  "124": {
+    "name": "jynx",
+    "cry": "jynx.mp3"
+  },
+  "125": {
+    "name": "electabuzz",
+    "cry": "electabuzz.mp3"
+  },
+  "126": {
+    "name": "magmar",
+    "cry": "magmar.mp3"
+  },
+  "127": {
+    "name": "pinsir",
+    "cry": "pinsir.mp3"
+  },
+  "128": {
+    "name": "tauros",
+    "cry": "tauros.mp3"
+  },
+  "129": {
+    "name": "magikarp",
+    "cry": "magikarp.mp3"
+  },
+  "130": {
+    "name": "gyarados",
+    "cry": "gyarados.mp3"
+  },
+  "131": {
+    "name": "lapras",
+    "cry": "lapras.mp3"
+  },
+  "132": {
+    "name": "ditto",
+    "cry": "ditto.mp3"
+  },
+  "133": {
+    "name": "eevee",
+    "cry": "eevee.mp3"
+  },
+  "134": {
+    "name": "vaporeon",
+    "cry": "vaporeon.mp3"
+  },
+  "135": {
+    "name": "jolteon",
+    "cry": "jolteon.mp3"
+  },
+  "136": {
+    "name": "flareon",
+    "cry": "flareon.mp3"
+  },
+  "137": {
+    "name": "porygon",
+    "cry": "porygon.mp3"
+  },
+  "138": {
+    "name": "omanyte",
+    "cry": "omanyte.mp3"
+  },
+  "139": {
+    "name": "omastar",
+    "cry": "omastar.mp3"
+  },
+  "140": {
+    "name": "kabuto",
+    "cry": "kabuto.mp3"
+  },
+  "141": {
+    "name": "kabutops",
+    "cry": "kabutops.mp3"
+  },
+  "142": {
+    "name": "aerodactyl",
+    "cry": "aerodactyl.mp3"
+  },
+  "143": {
+    "name": "snorlax",
+    "cry": "snorlax.mp3"
+  },
+  "144": {
+    "name": "articuno",
+    "cry": "articuno.mp3"
+  },
+  "145": {
+    "name": "zapdos",
+    "cry": "zapdos.mp3"
+  },
+  "146": {
+    "name": "moltres",
+    "cry": "moltres.mp3"
+  },
+  "147": {
+    "name": "dratini",
+    "cry": "dratini.mp3"
+  },
+  "148": {
+    "name": "dragonair",
+    "cry": "dragonair.mp3"
+  },
+  "149": {
+    "name": "dragonite",
+    "cry": "dragonite.mp3"
+  },
+  "150": {
+    "name": "mewtwo",
+    "cry": "mewtwo.mp3"
+  },
+  "151": {
+    "name": "mew",
+    "cry": "mew.mp3"
+  },
+  "152": {
+    "name": "chikorita",
+    "cry": "chikorita.mp3"
+  },
+  "153": {
+    "name": "bayleef",
+    "cry": "bayleef.mp3"
+  },
+  "154": {
+    "name": "meganium",
+    "cry": "meganium.mp3"
+  },
+  "155": {
+    "name": "cyndaquil",
+    "cry": "cyndaquil.mp3"
+  },
+  "156": {
+    "name": "quilava",
+    "cry": "quilava.mp3"
+  },
+  "157": {
+    "name": "typhlosion",
+    "cry": "typhlosion.mp3"
+  },
+  "158": {
+    "name": "totodile",
+    "cry": "totodile.mp3"
+  },
+  "159": {
+    "name": "croconaw",
+    "cry": "croconaw.mp3"
+  },
+  "160": {
+    "name": "feraligatr",
+    "cry": "feraligatr.mp3"
+  },
+  "161": {
+    "name": "sentret",
+    "cry": "sentret.mp3"
+  },
+  "162": {
+    "name": "furret",
+    "cry": "furret.mp3"
+  },
+  "163": {
+    "name": "hoothoot",
+    "cry": "hoothoot.mp3"
+  },
+  "164": {
+    "name": "noctowl",
+    "cry": "noctowl.mp3"
+  },
+  "165": {
+    "name": "ledyba",
+    "cry": "ledyba.mp3"
+  },
+  "166": {
+    "name": "ledian",
+    "cry": "ledian.mp3"
+  },
+  "167": {
+    "name": "spinarak",
+    "cry": "spinarak.mp3"
+  },
+  "168": {
+    "name": "ariados",
+    "cry": "ariados.mp3"
+  },
+  "169": {
+    "name": "crobat",
+    "cry": "crobat.mp3"
+  },
+  "170": {
+    "name": "chinchou",
+    "cry": "chinchou.mp3"
+  },
+  "171": {
+    "name": "lanturn",
+    "cry": "lanturn.mp3"
+  },
+  "172": {
+    "name": "pichu",
+    "cry": "pichu.mp3"
+  },
+  "173": {
+    "name": "cleffa",
+    "cry": "cleffa.mp3"
+  },
+  "174": {
+    "name": "igglybuff",
+    "cry": "igglybuff.mp3"
+  },
+  "175": {
+    "name": "togepi",
+    "cry": "togepi.mp3"
+  },
+  "176": {
+    "name": "togetic",
+    "cry": "togetic.mp3"
+  },
+  "177": {
+    "name": "natu",
+    "cry": "natu.mp3"
+  },
+  "178": {
+    "name": "xatu",
+    "cry": "xatu.mp3"
+  },
+  "179": {
+    "name": "mareep",
+    "cry": "mareep.mp3"
+  },
+  "180": {
+    "name": "flaaffy",
+    "cry": "flaaffy.mp3"
+  },
+  "181": {
+    "name": "ampharos",
+    "cry": "ampharos.mp3"
+  },
+  "182": {
+    "name": "bellossom",
+    "cry": "bellossom.mp3"
+  },
+  "183": {
+    "name": "marill",
+    "cry": "marill.mp3"
+  },
+  "184": {
+    "name": "azumarill",
+    "cry": "azumarill.mp3"
+  },
+  "185": {
+    "name": "sudowoodo",
+    "cry": "sudowoodo.mp3"
+  },
+  "186": {
+    "name": "politoed",
+    "cry": "politoed.mp3"
+  },
+  "187": {
+    "name": "hoppip",
+    "cry": "hoppip.mp3"
+  },
+  "188": {
+    "name": "skiploom",
+    "cry": "skiploom.mp3"
+  },
+  "189": {
+    "name": "jumpluff",
+    "cry": "jumpluff.mp3"
+  },
+  "190": {
+    "name": "aipom",
+    "cry": "aipom.mp3"
+  },
+  "191": {
+    "name": "sunkern",
+    "cry": "sunkern.mp3"
+  },
+  "192": {
+    "name": "sunflora",
+    "cry": "sunflora.mp3"
+  },
+  "193": {
+    "name": "yanma",
+    "cry": "yanma.mp3"
+  },
+  "194": {
+    "name": "wooper",
+    "cry": "wooper.mp3"
+  },
+  "195": {
+    "name": "quagsire",
+    "cry": "quagsire.mp3"
+  },
+  "196": {
+    "name": "espeon",
+    "cry": "espeon.mp3"
+  },
+  "197": {
+    "name": "umbreon",
+    "cry": "umbreon.mp3"
+  },
+  "198": {
+    "name": "murkrow",
+    "cry": "murkrow.mp3"
+  },
+  "199": {
+    "name": "slowking",
+    "cry": "slowking.mp3"
+  },
+  "200": {
+    "name": "misdreavus",
+    "cry": "misdreavus.mp3"
+  },
+  "201": {
+    "name": "unown",
+    "cry": "unown.mp3"
+  },
+  "202": {
+    "name": "wobbuffet",
+    "cry": "wobbuffet.mp3"
+  },
+  "203": {
+    "name": "girafarig",
+    "cry": "girafarig.mp3"
+  },
+  "204": {
+    "name": "pineco",
+    "cry": "pineco.mp3"
+  },
+  "205": {
+    "name": "forretress",
+    "cry": "forretress.mp3"
+  },
+  "206": {
+    "name": "dunsparce",
+    "cry": "dunsparce.mp3"
+  },
+  "207": {
+    "name": "gligar",
+    "cry": "gligar.mp3"
+  },
+  "208": {
+    "name": "steelix",
+    "cry": "steelix.mp3"
+  },
+  "209": {
+    "name": "snubbull",
+    "cry": "snubbull.mp3"
+  },
+  "210": {
+    "name": "granbull",
+    "cry": "granbull.mp3"
+  },
+  "211": {
+    "name": "qwilfish",
+    "cry": "qwilfish.mp3"
+  },
+  "212": {
+    "name": "scizor",
+    "cry": "scizor.mp3"
+  },
+  "213": {
+    "name": "shuckle",
+    "cry": "shuckle.mp3"
+  },
+  "214": {
+    "name": "heracross",
+    "cry": "heracross.mp3"
+  },
+  "215": {
+    "name": "sneasel",
+    "cry": "sneasel.mp3"
+  },
+  "216": {
+    "name": "teddiursa",
+    "cry": "teddiursa.mp3"
+  },
+  "217": {
+    "name": "ursaring",
+    "cry": "ursaring.mp3"
+  },
+  "218": {
+    "name": "slugma",
+    "cry": "slugma.mp3"
+  },
+  "219": {
+    "name": "magcargo",
+    "cry": "magcargo.mp3"
+  },
+  "220": {
+    "name": "swinub",
+    "cry": "swinub.mp3"
+  },
+  "221": {
+    "name": "piloswine",
+    "cry": "piloswine.mp3"
+  },
+  "222": {
+    "name": "corsola",
+    "cry": "corsola.mp3"
+  },
+  "223": {
+    "name": "remoraid",
+    "cry": "remoraid.mp3"
+  },
+  "224": {
+    "name": "octillery",
+    "cry": "octillery.mp3"
+  },
+  "225": {
+    "name": "delibird",
+    "cry": "delibird.mp3"
+  },
+  "226": {
+    "name": "mantine",
+    "cry": "mantine.mp3"
+  },
+  "227": {
+    "name": "skarmory",
+    "cry": "skarmory.mp3"
+  },
+  "228": {
+    "name": "houndour",
+    "cry": "houndour.mp3"
+  },
+  "229": {
+    "name": "houndoom",
+    "cry": "houndoom.mp3"
+  },
+  "230": {
+    "name": "kingdra",
+    "cry": "kingdra.mp3"
+  },
+  "231": {
+    "name": "phanpy",
+    "cry": "phanpy.mp3"
+  },
+  "232": {
+    "name": "donphan",
+    "cry": "donphan.mp3"
+  },
+  "233": {
+    "name": "porygon2",
+    "cry": "porygon2.mp3"
+  },
+  "234": {
+    "name": "stantler",
+    "cry": "stantler.mp3"
+  },
+  "235": {
+    "name": "smeargle",
+    "cry": "smeargle.mp3"
+  },
+  "236": {
+    "name": "tyrogue",
+    "cry": "tyrogue.mp3"
+  },
+  "237": {
+    "name": "hitmontop",
+    "cry": "hitmontop.mp3"
+  },
+  "238": {
+    "name": "smoochum",
+    "cry": "smoochum.mp3"
+  },
+  "239": {
+    "name": "elekid",
+    "cry": "elekid.mp3"
+  },
+  "240": {
+    "name": "magby",
+    "cry": "magby.mp3"
+  },
+  "241": {
+    "name": "miltank",
+    "cry": "miltank.mp3"
+  },
+  "242": {
+    "name": "blissey",
+    "cry": "blissey.mp3"
+  },
+  "243": {
+    "name": "raikou",
+    "cry": "raikou.mp3"
+  },
+  "244": {
+    "name": "entei",
+    "cry": "entei.mp3"
+  },
+  "245": {
+    "name": "suicune",
+    "cry": "suicune.mp3"
+  },
+  "246": {
+    "name": "larvitar",
+    "cry": "larvitar.mp3"
+  },
+  "247": {
+    "name": "pupitar",
+    "cry": "pupitar.mp3"
+  },
+  "248": {
+    "name": "tyranitar",
+    "cry": "tyranitar.mp3"
+  },
+  "249": {
+    "name": "lugia",
+    "cry": "lugia.mp3"
+  },
+  "250": {
+    "name": "ho-oh",
+    "cry": "hooh.mp3"
+  },
+  "251": {
+    "name": "celebi",
+    "cry": "celebi.mp3"
+  },
+  "252": {
+    "name": "treecko",
+    "cry": "treecko.mp3"
+  },
+  "253": {
+    "name": "grovyle",
+    "cry": "grovyle.mp3"
+  },
+  "254": {
+    "name": "sceptile",
+    "cry": "sceptile.mp3"
+  },
+  "255": {
+    "name": "torchic",
+    "cry": "torchic.mp3"
+  },
+  "256": {
+    "name": "combusken",
+    "cry": "combusken.mp3"
+  },
+  "257": {
+    "name": "blaziken",
+    "cry": "blaziken.mp3"
+  },
+  "258": {
+    "name": "mudkip",
+    "cry": "mudkip.mp3"
+  },
+  "259": {
+    "name": "marshtomp",
+    "cry": "marshtomp.mp3"
+  },
+  "260": {
+    "name": "swampert",
+    "cry": "swampert.mp3"
+  },
+  "261": {
+    "name": "poochyena",
+    "cry": "poochyena.mp3"
+  },
+  "262": {
+    "name": "mightyena",
+    "cry": "mightyena.mp3"
+  },
+  "263": {
+    "name": "zigzagoon",
+    "cry": "zigzagoon.mp3"
+  },
+  "264": {
+    "name": "linoone",
+    "cry": "linoone.mp3"
+  },
+  "265": {
+    "name": "wurmple",
+    "cry": "wurmple.mp3"
+  },
+  "266": {
+    "name": "silcoon",
+    "cry": "silcoon.mp3"
+  },
+  "267": {
+    "name": "beautifly",
+    "cry": "beautifly.mp3"
+  },
+  "268": {
+    "name": "cascoon",
+    "cry": "cascoon.mp3"
+  },
+  "269": {
+    "name": "dustox",
+    "cry": "dustox.mp3"
+  },
+  "270": {
+    "name": "lotad",
+    "cry": "lotad.mp3"
+  },
+  "271": {
+    "name": "lombre",
+    "cry": "lombre.mp3"
+  },
+  "272": {
+    "name": "ludicolo",
+    "cry": "ludicolo.mp3"
+  },
+  "273": {
+    "name": "seedot",
+    "cry": "seedot.mp3"
+  },
+  "274": {
+    "name": "nuzleaf",
+    "cry": "nuzleaf.mp3"
+  },
+  "275": {
+    "name": "shiftry",
+    "cry": "shiftry.mp3"
+  },
+  "276": {
+    "name": "taillow",
+    "cry": "taillow.mp3"
+  },
+  "277": {
+    "name": "swellow",
+    "cry": "swellow.mp3"
+  },
+  "278": {
+    "name": "wingull",
+    "cry": "wingull.mp3"
+  },
+  "279": {
+    "name": "pelipper",
+    "cry": "pelipper.mp3"
+  },
+  "280": {
+    "name": "ralts",
+    "cry": "ralts.mp3"
+  },
+  "281": {
+    "name": "kirlia",
+    "cry": "kirlia.mp3"
+  },
+  "282": {
+    "name": "gardevoir",
+    "cry": "gardevoir.mp3"
+  },
+  "283": {
+    "name": "surskit",
+    "cry": "surskit.mp3"
+  },
+  "284": {
+    "name": "masquerain",
+    "cry": "masquerain.mp3"
+  },
+  "285": {
+    "name": "shroomish",
+    "cry": "shroomish.mp3"
+  },
+  "286": {
+    "name": "breloom",
+    "cry": "breloom.mp3"
+  },
+  "287": {
+    "name": "slakoth",
+    "cry": "slakoth.mp3"
+  },
+  "288": {
+    "name": "vigoroth",
+    "cry": "vigoroth.mp3"
+  },
+  "289": {
+    "name": "slaking",
+    "cry": "slaking.mp3"
+  },
+  "290": {
+    "name": "nincada",
+    "cry": "nincada.mp3"
+  },
+  "291": {
+    "name": "ninjask",
+    "cry": "ninjask.mp3"
+  },
+  "292": {
+    "name": "shedinja",
+    "cry": "shedinja.mp3"
+  },
+  "293": {
+    "name": "whismur",
+    "cry": "whismur.mp3"
+  },
+  "294": {
+    "name": "loudred",
+    "cry": "loudred.mp3"
+  },
+  "295": {
+    "name": "exploud",
+    "cry": "exploud.mp3"
+  },
+  "296": {
+    "name": "makuhita",
+    "cry": "makuhita.mp3"
+  },
+  "297": {
+    "name": "hariyama",
+    "cry": "hariyama.mp3"
+  },
+  "298": {
+    "name": "azurill",
+    "cry": "azurill.mp3"
+  },
+  "299": {
+    "name": "nosepass",
+    "cry": "nosepass.mp3"
+  },
+  "300": {
+    "name": "skitty",
+    "cry": "skitty.mp3"
+  },
+  "301": {
+    "name": "delcatty",
+    "cry": "delcatty.mp3"
+  },
+  "302": {
+    "name": "sableye",
+    "cry": "sableye.mp3"
+  },
+  "303": {
+    "name": "mawile",
+    "cry": "mawile.mp3"
+  },
+  "304": {
+    "name": "aron",
+    "cry": "aron.mp3"
+  },
+  "305": {
+    "name": "lairon",
+    "cry": "lairon.mp3"
+  },
+  "306": {
+    "name": "aggron",
+    "cry": "aggron.mp3"
+  },
+  "307": {
+    "name": "meditite",
+    "cry": "meditite.mp3"
+  },
+  "308": {
+    "name": "medicham",
+    "cry": "medicham.mp3"
+  },
+  "309": {
+    "name": "electrike",
+    "cry": "electrike.mp3"
+  },
+  "310": {
+    "name": "manectric",
+    "cry": "manectric.mp3"
+  },
+  "311": {
+    "name": "plusle",
+    "cry": "plusle.mp3"
+  },
+  "312": {
+    "name": "minun",
+    "cry": "minun.mp3"
+  },
+  "313": {
+    "name": "volbeat",
+    "cry": "volbeat.mp3"
+  },
+  "314": {
+    "name": "illumise",
+    "cry": "illumise.mp3"
+  },
+  "315": {
+    "name": "roselia",
+    "cry": "roselia.mp3"
+  },
+  "316": {
+    "name": "gulpin",
+    "cry": "gulpin.mp3"
+  },
+  "317": {
+    "name": "swalot",
+    "cry": "swalot.mp3"
+  },
+  "318": {
+    "name": "carvanha",
+    "cry": "carvanha.mp3"
+  },
+  "319": {
+    "name": "sharpedo",
+    "cry": "sharpedo.mp3"
+  },
+  "320": {
+    "name": "wailmer",
+    "cry": "wailmer.mp3"
+  },
+  "321": {
+    "name": "wailord",
+    "cry": "wailord.mp3"
+  },
+  "322": {
+    "name": "numel",
+    "cry": "numel.mp3"
+  },
+  "323": {
+    "name": "camerupt",
+    "cry": "camerupt.mp3"
+  },
+  "324": {
+    "name": "torkoal",
+    "cry": "torkoal.mp3"
+  },
+  "325": {
+    "name": "spoink",
+    "cry": "spoink.mp3"
+  },
+  "326": {
+    "name": "grumpig",
+    "cry": "grumpig.mp3"
+  },
+  "327": {
+    "name": "spinda",
+    "cry": "spinda.mp3"
+  },
+  "328": {
+    "name": "trapinch",
+    "cry": "trapinch.mp3"
+  },
+  "329": {
+    "name": "vibrava",
+    "cry": "vibrava.mp3"
+  },
+  "330": {
+    "name": "flygon",
+    "cry": "flygon.mp3"
+  },
+  "331": {
+    "name": "cacnea",
+    "cry": "cacnea.mp3"
+  },
+  "332": {
+    "name": "cacturne",
+    "cry": "cacturne.mp3"
+  },
+  "333": {
+    "name": "swablu",
+    "cry": "swablu.mp3"
+  },
+  "334": {
+    "name": "altaria",
+    "cry": "altaria.mp3"
+  },
+  "335": {
+    "name": "zangoose",
+    "cry": "zangoose.mp3"
+  },
+  "336": {
+    "name": "seviper",
+    "cry": "seviper.mp3"
+  },
+  "337": {
+    "name": "lunatone",
+    "cry": "lunatone.mp3"
+  },
+  "338": {
+    "name": "solrock",
+    "cry": "solrock.mp3"
+  },
+  "339": {
+    "name": "barboach",
+    "cry": "barboach.mp3"
+  },
+  "340": {
+    "name": "whiscash",
+    "cry": "whiscash.mp3"
+  },
+  "341": {
+    "name": "corphish",
+    "cry": "corphish.mp3"
+  },
+  "342": {
+    "name": "crawdaunt",
+    "cry": "crawdaunt.mp3"
+  },
+  "343": {
+    "name": "baltoy",
+    "cry": "baltoy.mp3"
+  },
+  "344": {
+    "name": "claydol",
+    "cry": "claydol.mp3"
+  },
+  "345": {
+    "name": "lileep",
+    "cry": "lileep.mp3"
+  },
+  "346": {
+    "name": "cradily",
+    "cry": "cradily.mp3"
+  },
+  "347": {
+    "name": "anorith",
+    "cry": "anorith.mp3"
+  },
+  "348": {
+    "name": "armaldo",
+    "cry": "armaldo.mp3"
+  },
+  "349": {
+    "name": "feebas",
+    "cry": "feebas.mp3"
+  },
+  "350": {
+    "name": "milotic",
+    "cry": "milotic.mp3"
+  },
+  "351": {
+    "name": "castform",
+    "cry": "castform.mp3"
+  },
+  "352": {
+    "name": "kecleon",
+    "cry": "kecleon.mp3"
+  },
+  "353": {
+    "name": "shuppet",
+    "cry": "shuppet.mp3"
+  },
+  "354": {
+    "name": "banette",
+    "cry": "banette.mp3"
+  },
+  "355": {
+    "name": "duskull",
+    "cry": "duskull.mp3"
+  },
+  "356": {
+    "name": "dusclops",
+    "cry": "dusclops.mp3"
+  },
+  "357": {
+    "name": "tropius",
+    "cry": "tropius.mp3"
+  },
+  "358": {
+    "name": "chimecho",
+    "cry": "chimecho.mp3"
+  },
+  "359": {
+    "name": "absol",
+    "cry": "absol.mp3"
+  },
+  "360": {
+    "name": "wynaut",
+    "cry": "wynaut.mp3"
+  },
+  "361": {
+    "name": "snorunt",
+    "cry": "snorunt.mp3"
+  },
+  "362": {
+    "name": "glalie",
+    "cry": "glalie.mp3"
+  },
+  "363": {
+    "name": "spheal",
+    "cry": "spheal.mp3"
+  },
+  "364": {
+    "name": "sealeo",
+    "cry": "sealeo.mp3"
+  },
+  "365": {
+    "name": "walrein",
+    "cry": "walrein.mp3"
+  },
+  "366": {
+    "name": "clamperl",
+    "cry": "clamperl.mp3"
+  },
+  "367": {
+    "name": "huntail",
+    "cry": "huntail.mp3"
+  },
+  "368": {
+    "name": "gorebyss",
+    "cry": "gorebyss.mp3"
+  },
+  "369": {
+    "name": "relicanth",
+    "cry": "relicanth.mp3"
+  },
+  "370": {
+    "name": "luvdisc",
+    "cry": "luvdisc.mp3"
+  },
+  "371": {
+    "name": "bagon",
+    "cry": "bagon.mp3"
+  },
+  "372": {
+    "name": "shelgon",
+    "cry": "shelgon.mp3"
+  },
+  "373": {
+    "name": "salamence",
+    "cry": "salamence.mp3"
+  },
+  "374": {
+    "name": "beldum",
+    "cry": "beldum.mp3"
+  },
+  "375": {
+    "name": "metang",
+    "cry": "metang.mp3"
+  },
+  "376": {
+    "name": "metagross",
+    "cry": "metagross.mp3"
+  },
+  "377": {
+    "name": "regirock",
+    "cry": "regirock.mp3"
+  },
+  "378": {
+    "name": "regice",
+    "cry": "regice.mp3"
+  },
+  "379": {
+    "name": "registeel",
+    "cry": "registeel.mp3"
+  },
+  "380": {
+    "name": "latias",
+    "cry": "latias.mp3"
+  },
+  "381": {
+    "name": "latios",
+    "cry": "latios.mp3"
+  },
+  "382": {
+    "name": "kyogre",
+    "cry": "kyogre.mp3"
+  },
+  "383": {
+    "name": "groudon",
+    "cry": "groudon.mp3"
+  },
+  "384": {
+    "name": "rayquaza",
+    "cry": "rayquaza.mp3"
+  },
+  "385": {
+    "name": "jirachi",
+    "cry": "jirachi.mp3"
+  },
+  "386": {
+    "name": "deoxys-normal",
+    "cry": "deoxys.mp3"
+  },
+  "387": {
+    "name": "turtwig",
+    "cry": "turtwig.mp3"
+  },
+  "388": {
+    "name": "grotle",
+    "cry": "grotle.mp3"
+  },
+  "389": {
+    "name": "torterra",
+    "cry": "torterra.mp3"
+  },
+  "390": {
+    "name": "chimchar",
+    "cry": "chimchar.mp3"
+  },
+  "391": {
+    "name": "monferno",
+    "cry": "monferno.mp3"
+  },
+  "392": {
+    "name": "infernape",
+    "cry": "infernape.mp3"
+  },
+  "393": {
+    "name": "piplup",
+    "cry": "piplup.mp3"
+  },
+  "394": {
+    "name": "prinplup",
+    "cry": "prinplup.mp3"
+  },
+  "395": {
+    "name": "empoleon",
+    "cry": "empoleon.mp3"
+  },
+  "396": {
+    "name": "starly",
+    "cry": "starly.mp3"
+  },
+  "397": {
+    "name": "staravia",
+    "cry": "staravia.mp3"
+  },
+  "398": {
+    "name": "staraptor",
+    "cry": "staraptor.mp3"
+  },
+  "399": {
+    "name": "bidoof",
+    "cry": "bidoof.mp3"
+  },
+  "400": {
+    "name": "bibarel",
+    "cry": "bibarel.mp3"
+  },
+  "401": {
+    "name": "kricketot",
+    "cry": "kricketot.mp3"
+  },
+  "402": {
+    "name": "kricketune",
+    "cry": "kricketune.mp3"
+  },
+  "403": {
+    "name": "shinx",
+    "cry": "shinx.mp3"
+  },
+  "404": {
+    "name": "luxio",
+    "cry": "luxio.mp3"
+  },
+  "405": {
+    "name": "luxray",
+    "cry": "luxray.mp3"
+  },
+  "406": {
+    "name": "budew",
+    "cry": "budew.mp3"
+  },
+  "407": {
+    "name": "roserade",
+    "cry": "roserade.mp3"
+  },
+  "408": {
+    "name": "cranidos",
+    "cry": "cranidos.mp3"
+  },
+  "409": {
+    "name": "rampardos",
+    "cry": "rampardos.mp3"
+  },
+  "410": {
+    "name": "shieldon",
+    "cry": "shieldon.mp3"
+  },
+  "411": {
+    "name": "bastiodon",
+    "cry": "bastiodon.mp3"
+  },
+  "412": {
+    "name": "burmy",
+    "cry": "burmy.mp3"
+  },
+  "413": {
+    "name": "wormadam-plant",
+    "cry": "wormadam.mp3"
+  },
+  "414": {
+    "name": "mothim",
+    "cry": "mothim.mp3"
+  },
+  "415": {
+    "name": "combee",
+    "cry": "combee.mp3"
+  },
+  "416": {
+    "name": "vespiquen",
+    "cry": "vespiquen.mp3"
+  },
+  "417": {
+    "name": "pachirisu",
+    "cry": "pachirisu.mp3"
+  },
+  "418": {
+    "name": "buizel",
+    "cry": "buizel.mp3"
+  },
+  "419": {
+    "name": "floatzel",
+    "cry": "floatzel.mp3"
+  },
+  "420": {
+    "name": "cherubi",
+    "cry": "cherubi.mp3"
+  },
+  "421": {
+    "name": "cherrim",
+    "cry": "cherrim.mp3"
+  },
+  "422": {
+    "name": "shellos",
+    "cry": "shellos.mp3"
+  },
+  "423": {
+    "name": "gastrodon",
+    "cry": "gastrodon.mp3"
+  },
+  "424": {
+    "name": "ambipom",
+    "cry": "ambipom.mp3"
+  },
+  "425": {
+    "name": "drifloon",
+    "cry": "drifloon.mp3"
+  },
+  "426": {
+    "name": "drifblim",
+    "cry": "drifblim.mp3"
+  },
+  "427": {
+    "name": "buneary",
+    "cry": "buneary.mp3"
+  },
+  "428": {
+    "name": "lopunny",
+    "cry": "lopunny.mp3"
+  },
+  "429": {
+    "name": "mismagius",
+    "cry": "mismagius.mp3"
+  },
+  "430": {
+    "name": "honchkrow",
+    "cry": "honchkrow.mp3"
+  },
+  "431": {
+    "name": "glameow",
+    "cry": "glameow.mp3"
+  },
+  "432": {
+    "name": "purugly",
+    "cry": "purugly.mp3"
+  },
+  "433": {
+    "name": "chingling",
+    "cry": "chingling.mp3"
+  },
+  "434": {
+    "name": "stunky",
+    "cry": "stunky.mp3"
+  },
+  "435": {
+    "name": "skuntank",
+    "cry": "skuntank.mp3"
+  },
+  "436": {
+    "name": "bronzor",
+    "cry": "bronzor.mp3"
+  },
+  "437": {
+    "name": "bronzong",
+    "cry": "bronzong.mp3"
+  },
+  "438": {
+    "name": "bonsly",
+    "cry": "bonsly.mp3"
+  },
+  "439": {
+    "name": "mime-jr",
+    "cry": "mimejr.mp3"
+  },
+  "440": {
+    "name": "happiny",
+    "cry": "happiny.mp3"
+  },
+  "441": {
+    "name": "chatot",
+    "cry": "chatot.mp3"
+  },
+  "442": {
+    "name": "spiritomb",
+    "cry": "spiritomb.mp3"
+  },
+  "443": {
+    "name": "gible",
+    "cry": "gible.mp3"
+  },
+  "444": {
+    "name": "gabite",
+    "cry": "gabite.mp3"
+  },
+  "445": {
+    "name": "garchomp",
+    "cry": "garchomp.mp3"
+  },
+  "446": {
+    "name": "munchlax",
+    "cry": "munchlax.mp3"
+  },
+  "447": {
+    "name": "riolu",
+    "cry": "riolu.mp3"
+  },
+  "448": {
+    "name": "lucario",
+    "cry": "lucario.mp3"
+  },
+  "449": {
+    "name": "hippopotas",
+    "cry": "hippopotas.mp3"
+  },
+  "450": {
+    "name": "hippowdon",
+    "cry": "hippowdon.mp3"
+  },
+  "451": {
+    "name": "skorupi",
+    "cry": "skorupi.mp3"
+  },
+  "452": {
+    "name": "drapion",
+    "cry": "drapion.mp3"
+  },
+  "453": {
+    "name": "croagunk",
+    "cry": "croagunk.mp3"
+  },
+  "454": {
+    "name": "toxicroak",
+    "cry": "toxicroak.mp3"
+  },
+  "455": {
+    "name": "carnivine",
+    "cry": "carnivine.mp3"
+  },
+  "456": {
+    "name": "finneon",
+    "cry": "finneon.mp3"
+  },
+  "457": {
+    "name": "lumineon",
+    "cry": "lumineon.mp3"
+  },
+  "458": {
+    "name": "mantyke",
+    "cry": "mantyke.mp3"
+  },
+  "459": {
+    "name": "snover",
+    "cry": "snover.mp3"
+  },
+  "460": {
+    "name": "abomasnow",
+    "cry": "abomasnow.mp3"
+  },
+  "461": {
+    "name": "weavile",
+    "cry": "weavile.mp3"
+  },
+  "462": {
+    "name": "magnezone",
+    "cry": "magnezone.mp3"
+  },
+  "463": {
+    "name": "lickilicky",
+    "cry": "lickilicky.mp3"
+  },
+  "464": {
+    "name": "rhyperior",
+    "cry": "rhyperior.mp3"
+  },
+  "465": {
+    "name": "tangrowth",
+    "cry": "tangrowth.mp3"
+  },
+  "466": {
+    "name": "electivire",
+    "cry": "electivire.mp3"
+  },
+  "467": {
+    "name": "magmortar",
+    "cry": "magmortar.mp3"
+  },
+  "468": {
+    "name": "togekiss",
+    "cry": "togekiss.mp3"
+  },
+  "469": {
+    "name": "yanmega",
+    "cry": "yanmega.mp3"
+  },
+  "470": {
+    "name": "leafeon",
+    "cry": "leafeon.mp3"
+  },
+  "471": {
+    "name": "glaceon",
+    "cry": "glaceon.mp3"
+  },
+  "472": {
+    "name": "gliscor",
+    "cry": "gliscor.mp3"
+  },
+  "473": {
+    "name": "mamoswine",
+    "cry": "mamoswine.mp3"
+  },
+  "474": {
+    "name": "porygon-z",
+    "cry": "porygonz.mp3"
+  },
+  "475": {
+    "name": "gallade",
+    "cry": "gallade.mp3"
+  },
+  "476": {
+    "name": "probopass",
+    "cry": "probopass.mp3"
+  },
+  "477": {
+    "name": "dusknoir",
+    "cry": "dusknoir.mp3"
+  },
+  "478": {
+    "name": "froslass",
+    "cry": "froslass.mp3"
+  },
+  "479": {
+    "name": "rotom",
+    "cry": "rotom.mp3"
+  },
+  "480": {
+    "name": "uxie",
+    "cry": "uxie.mp3"
+  },
+  "481": {
+    "name": "mesprit",
+    "cry": "mesprit.mp3"
+  },
+  "482": {
+    "name": "azelf",
+    "cry": "azelf.mp3"
+  },
+  "483": {
+    "name": "dialga",
+    "cry": "dialga.mp3"
+  },
+  "484": {
+    "name": "palkia",
+    "cry": "palkia.mp3"
+  },
+  "485": {
+    "name": "heatran",
+    "cry": "heatran.mp3"
+  },
+  "486": {
+    "name": "regigigas",
+    "cry": "regigigas.mp3"
+  },
+  "487": {
+    "name": "giratina-altered",
+    "cry": "giratina.mp3"
+  },
+  "488": {
+    "name": "cresselia",
+    "cry": "cresselia.mp3"
+  },
+  "489": {
+    "name": "phione",
+    "cry": "phione.mp3"
+  },
+  "490": {
+    "name": "manaphy",
+    "cry": "manaphy.mp3"
+  },
+  "491": {
+    "name": "darkrai",
+    "cry": "darkrai.mp3"
+  },
+  "492": {
+    "name": "shaymin-land",
+    "cry": "shaymin.mp3"
+  },
+  "493": {
+    "name": "arceus",
+    "cry": "arceus.mp3"
+  },
+  "494": {
+    "name": "victini",
+    "cry": "victini.mp3"
+  },
+  "495": {
+    "name": "snivy",
+    "cry": "snivy.mp3"
+  },
+  "496": {
+    "name": "servine",
+    "cry": "servine.mp3"
+  },
+  "497": {
+    "name": "serperior",
+    "cry": "serperior.mp3"
+  },
+  "498": {
+    "name": "tepig",
+    "cry": "tepig.mp3"
+  },
+  "499": {
+    "name": "pignite",
+    "cry": "pignite.mp3"
+  },
+  "500": {
+    "name": "emboar",
+    "cry": "emboar.mp3"
+  },
+  "501": {
+    "name": "oshawott",
+    "cry": "oshawott.mp3"
+  },
+  "502": {
+    "name": "dewott",
+    "cry": "dewott.mp3"
+  },
+  "503": {
+    "name": "samurott",
+    "cry": "samurott.mp3"
+  },
+  "504": {
+    "name": "patrat",
+    "cry": "patrat.mp3"
+  },
+  "505": {
+    "name": "watchog",
+    "cry": "watchog.mp3"
+  },
+  "506": {
+    "name": "lillipup",
+    "cry": "lillipup.mp3"
+  },
+  "507": {
+    "name": "herdier",
+    "cry": "herdier.mp3"
+  },
+  "508": {
+    "name": "stoutland",
+    "cry": "stoutland.mp3"
+  },
+  "509": {
+    "name": "purrloin",
+    "cry": "purrloin.mp3"
+  },
+  "510": {
+    "name": "liepard",
+    "cry": "liepard.mp3"
+  },
+  "511": {
+    "name": "pansage",
+    "cry": "pansage.mp3"
+  },
+  "512": {
+    "name": "simisage",
+    "cry": "simisage.mp3"
+  },
+  "513": {
+    "name": "pansear",
+    "cry": "pansear.mp3"
+  },
+  "514": {
+    "name": "simisear",
+    "cry": "simisear.mp3"
+  },
+  "515": {
+    "name": "panpour",
+    "cry": "panpour.mp3"
+  },
+  "516": {
+    "name": "simipour",
+    "cry": "simipour.mp3"
+  },
+  "517": {
+    "name": "munna",
+    "cry": "munna.mp3"
+  },
+  "518": {
+    "name": "musharna",
+    "cry": "musharna.mp3"
+  },
+  "519": {
+    "name": "pidove",
+    "cry": "pidove.mp3"
+  },
+  "520": {
+    "name": "tranquill",
+    "cry": "tranquill.mp3"
+  },
+  "521": {
+    "name": "unfezant",
+    "cry": "unfezant.mp3"
+  },
+  "522": {
+    "name": "blitzle",
+    "cry": "blitzle.mp3"
+  },
+  "523": {
+    "name": "zebstrika",
+    "cry": "zebstrika.mp3"
+  },
+  "524": {
+    "name": "roggenrola",
+    "cry": "roggenrola.mp3"
+  },
+  "525": {
+    "name": "boldore",
+    "cry": "boldore.mp3"
+  },
+  "526": {
+    "name": "gigalith",
+    "cry": "gigalith.mp3"
+  },
+  "527": {
+    "name": "woobat",
+    "cry": "woobat.mp3"
+  },
+  "528": {
+    "name": "swoobat",
+    "cry": "swoobat.mp3"
+  },
+  "529": {
+    "name": "drilbur",
+    "cry": "drilbur.mp3"
+  },
+  "530": {
+    "name": "excadrill",
+    "cry": "excadrill.mp3"
+  },
+  "531": {
+    "name": "audino",
+    "cry": "audino.mp3"
+  },
+  "532": {
+    "name": "timburr",
+    "cry": "timburr.mp3"
+  },
+  "533": {
+    "name": "gurdurr",
+    "cry": "gurdurr.mp3"
+  },
+  "534": {
+    "name": "conkeldurr",
+    "cry": "conkeldurr.mp3"
+  },
+  "535": {
+    "name": "tympole",
+    "cry": "tympole.mp3"
+  },
+  "536": {
+    "name": "palpitoad",
+    "cry": "palpitoad.mp3"
+  },
+  "537": {
+    "name": "seismitoad",
+    "cry": "seismitoad.mp3"
+  },
+  "538": {
+    "name": "throh",
+    "cry": "throh.mp3"
+  },
+  "539": {
+    "name": "sawk",
+    "cry": "sawk.mp3"
+  },
+  "540": {
+    "name": "sewaddle",
+    "cry": "sewaddle.mp3"
+  },
+  "541": {
+    "name": "swadloon",
+    "cry": "swadloon.mp3"
+  },
+  "542": {
+    "name": "leavanny",
+    "cry": "leavanny.mp3"
+  },
+  "543": {
+    "name": "venipede",
+    "cry": "venipede.mp3"
+  },
+  "544": {
+    "name": "whirlipede",
+    "cry": "whirlipede.mp3"
+  },
+  "545": {
+    "name": "scolipede",
+    "cry": "scolipede.mp3"
+  },
+  "546": {
+    "name": "cottonee",
+    "cry": "cottonee.mp3"
+  },
+  "547": {
+    "name": "whimsicott",
+    "cry": "whimsicott.mp3"
+  },
+  "548": {
+    "name": "petilil",
+    "cry": "petilil.mp3"
+  },
+  "549": {
+    "name": "lilligant",
+    "cry": "lilligant.mp3"
+  },
+  "550": {
+    "name": "basculin-red-striped",
+    "cry": "basculin.mp3"
+  },
+  "551": {
+    "name": "sandile",
+    "cry": "sandile.mp3"
+  },
+  "552": {
+    "name": "krokorok",
+    "cry": "krokorok.mp3"
+  },
+  "553": {
+    "name": "krookodile",
+    "cry": "krookodile.mp3"
+  },
+  "554": {
+    "name": "darumaka",
+    "cry": "darumaka.mp3"
+  },
+  "555": {
+    "name": "darmanitan-standard",
+    "cry": "darmanitan.mp3"
+  },
+  "556": {
+    "name": "maractus",
+    "cry": "maractus.mp3"
+  },
+  "557": {
+    "name": "dwebble",
+    "cry": "dwebble.mp3"
+  },
+  "558": {
+    "name": "crustle",
+    "cry": "crustle.mp3"
+  },
+  "559": {
+    "name": "scraggy",
+    "cry": "scraggy.mp3"
+  },
+  "560": {
+    "name": "scrafty",
+    "cry": "scrafty.mp3"
+  },
+  "561": {
+    "name": "sigilyph",
+    "cry": "sigilyph.mp3"
+  },
+  "562": {
+    "name": "yamask",
+    "cry": "yamask.mp3"
+  },
+  "563": {
+    "name": "cofagrigus",
+    "cry": "cofagrigus.mp3"
+  },
+  "564": {
+    "name": "tirtouga",
+    "cry": "tirtouga.mp3"
+  },
+  "565": {
+    "name": "carracosta",
+    "cry": "carracosta.mp3"
+  },
+  "566": {
+    "name": "archen",
+    "cry": "archen.mp3"
+  },
+  "567": {
+    "name": "archeops",
+    "cry": "archeops.mp3"
+  },
+  "568": {
+    "name": "trubbish",
+    "cry": "trubbish.mp3"
+  },
+  "569": {
+    "name": "garbodor",
+    "cry": "garbodor.mp3"
+  },
+  "570": {
+    "name": "zorua",
+    "cry": "zorua.mp3"
+  },
+  "571": {
+    "name": "zoroark",
+    "cry": "zoroark.mp3"
+  },
+  "572": {
+    "name": "minccino",
+    "cry": "minccino.mp3"
+  },
+  "573": {
+    "name": "cinccino",
+    "cry": "cinccino.mp3"
+  },
+  "574": {
+    "name": "gothita",
+    "cry": "gothita.mp3"
+  },
+  "575": {
+    "name": "gothorita",
+    "cry": "gothorita.mp3"
+  },
+  "576": {
+    "name": "gothitelle",
+    "cry": "gothitelle.mp3"
+  },
+  "577": {
+    "name": "solosis",
+    "cry": "solosis.mp3"
+  },
+  "578": {
+    "name": "duosion",
+    "cry": "duosion.mp3"
+  },
+  "579": {
+    "name": "reuniclus",
+    "cry": "reuniclus.mp3"
+  },
+  "580": {
+    "name": "ducklett",
+    "cry": "ducklett.mp3"
+  },
+  "581": {
+    "name": "swanna",
+    "cry": "swanna.mp3"
+  },
+  "582": {
+    "name": "vanillite",
+    "cry": "vanillite.mp3"
+  },
+  "583": {
+    "name": "vanillish",
+    "cry": "vanillish.mp3"
+  },
+  "584": {
+    "name": "vanilluxe",
+    "cry": "vanilluxe.mp3"
+  },
+  "585": {
+    "name": "deerling",
+    "cry": "deerling.mp3"
+  },
+  "586": {
+    "name": "sawsbuck",
+    "cry": "sawsbuck.mp3"
+  },
+  "587": {
+    "name": "emolga",
+    "cry": "emolga.mp3"
+  },
+  "588": {
+    "name": "karrablast",
+    "cry": "karrablast.mp3"
+  },
+  "589": {
+    "name": "escavalier",
+    "cry": "escavalier.mp3"
+  },
+  "590": {
+    "name": "foongus",
+    "cry": "foongus.mp3"
+  },
+  "591": {
+    "name": "amoonguss",
+    "cry": "amoonguss.mp3"
+  },
+  "592": {
+    "name": "frillish",
+    "cry": "frillish.mp3"
+  },
+  "593": {
+    "name": "jellicent",
+    "cry": "jellicent.mp3"
+  },
+  "594": {
+    "name": "alomomola",
+    "cry": "alomomola.mp3"
+  },
+  "595": {
+    "name": "joltik",
+    "cry": "joltik.mp3"
+  },
+  "596": {
+    "name": "galvantula",
+    "cry": "galvantula.mp3"
+  },
+  "597": {
+    "name": "ferroseed",
+    "cry": "ferroseed.mp3"
+  },
+  "598": {
+    "name": "ferrothorn",
+    "cry": "ferrothorn.mp3"
+  },
+  "599": {
+    "name": "klink",
+    "cry": "klink.mp3"
+  },
+  "600": {
+    "name": "klang",
+    "cry": "klang.mp3"
+  },
+  "601": {
+    "name": "klinklang",
+    "cry": "klinklang.mp3"
+  },
+  "602": {
+    "name": "tynamo",
+    "cry": "tynamo.mp3"
+  },
+  "603": {
+    "name": "eelektrik",
+    "cry": "eelektrik.mp3"
+  },
+  "604": {
+    "name": "eelektross",
+    "cry": "eelektross.mp3"
+  },
+  "605": {
+    "name": "elgyem",
+    "cry": "elgyem.mp3"
+  },
+  "606": {
+    "name": "beheeyem",
+    "cry": "beheeyem.mp3"
+  },
+  "607": {
+    "name": "litwick",
+    "cry": "litwick.mp3"
+  },
+  "608": {
+    "name": "lampent",
+    "cry": "lampent.mp3"
+  },
+  "609": {
+    "name": "chandelure",
+    "cry": "chandelure.mp3"
+  },
+  "610": {
+    "name": "axew",
+    "cry": "axew.mp3"
+  },
+  "611": {
+    "name": "fraxure",
+    "cry": "fraxure.mp3"
+  },
+  "612": {
+    "name": "haxorus",
+    "cry": "haxorus.mp3"
+  },
+  "613": {
+    "name": "cubchoo",
+    "cry": "cubchoo.mp3"
+  },
+  "614": {
+    "name": "beartic",
+    "cry": "beartic.mp3"
+  },
+  "615": {
+    "name": "cryogonal",
+    "cry": "cryogonal.mp3"
+  },
+  "616": {
+    "name": "shelmet",
+    "cry": "shelmet.mp3"
+  },
+  "617": {
+    "name": "accelgor",
+    "cry": "accelgor.mp3"
+  },
+  "618": {
+    "name": "stunfisk",
+    "cry": "stunfisk.mp3"
+  },
+  "619": {
+    "name": "mienfoo",
+    "cry": "mienfoo.mp3"
+  },
+  "620": {
+    "name": "mienshao",
+    "cry": "mienshao.mp3"
+  },
+  "621": {
+    "name": "druddigon",
+    "cry": "druddigon.mp3"
+  },
+  "622": {
+    "name": "golett",
+    "cry": "golett.mp3"
+  },
+  "623": {
+    "name": "golurk",
+    "cry": "golurk.mp3"
+  },
+  "624": {
+    "name": "pawniard",
+    "cry": "pawniard.mp3"
+  },
+  "625": {
+    "name": "bisharp",
+    "cry": "bisharp.mp3"
+  },
+  "626": {
+    "name": "bouffalant",
+    "cry": "bouffalant.mp3"
+  },
+  "627": {
+    "name": "rufflet",
+    "cry": "rufflet.mp3"
+  },
+  "628": {
+    "name": "braviary",
+    "cry": "braviary.mp3"
+  },
+  "629": {
+    "name": "vullaby",
+    "cry": "vullaby.mp3"
+  },
+  "630": {
+    "name": "mandibuzz",
+    "cry": "mandibuzz.mp3"
+  },
+  "631": {
+    "name": "heatmor",
+    "cry": "heatmor.mp3"
+  },
+  "632": {
+    "name": "durant",
+    "cry": "durant.mp3"
+  },
+  "633": {
+    "name": "deino",
+    "cry": "deino.mp3"
+  },
+  "634": {
+    "name": "zweilous",
+    "cry": "zweilous.mp3"
+  },
+  "635": {
+    "name": "hydreigon",
+    "cry": "hydreigon.mp3"
+  },
+  "636": {
+    "name": "larvesta",
+    "cry": "larvesta.mp3"
+  },
+  "637": {
+    "name": "volcarona",
+    "cry": "volcarona.mp3"
+  },
+  "638": {
+    "name": "cobalion",
+    "cry": "cobalion.mp3"
+  },
+  "639": {
+    "name": "terrakion",
+    "cry": "terrakion.mp3"
+  },
+  "640": {
+    "name": "virizion",
+    "cry": "virizion.mp3"
+  },
+  "641": {
+    "name": "tornadus-incarnate",
+    "cry": "tornadus.mp3"
+  },
+  "642": {
+    "name": "thundurus-incarnate",
+    "cry": "thundurus.mp3"
+  },
+  "643": {
+    "name": "reshiram",
+    "cry": "reshiram.mp3"
+  },
+  "644": {
+    "name": "zekrom",
+    "cry": "zekrom.mp3"
+  },
+  "645": {
+    "name": "landorus-incarnate",
+    "cry": "landorus.mp3"
+  },
+  "646": {
+    "name": "kyurem",
+    "cry": "kyurem.mp3"
+  },
+  "647": {
+    "name": "keldeo-ordinary",
+    "cry": "keldeo.mp3"
+  },
+  "648": {
+    "name": "meloetta-aria",
+    "cry": "meloetta.mp3"
+  },
+  "649": {
+    "name": "genesect",
+    "cry": "genesect.mp3"
+  },
+  "650": {
+    "name": "chespin",
+    "cry": "chespin.mp3"
+  },
+  "651": {
+    "name": "quilladin",
+    "cry": "quilladin.mp3"
+  },
+  "652": {
+    "name": "chesnaught",
+    "cry": "chesnaught.mp3"
+  },
+  "653": {
+    "name": "fennekin",
+    "cry": "fennekin.mp3"
+  },
+  "654": {
+    "name": "braixen",
+    "cry": "braixen.mp3"
+  },
+  "655": {
+    "name": "delphox",
+    "cry": "delphox.mp3"
+  },
+  "656": {
+    "name": "froakie",
+    "cry": "froakie.mp3"
+  },
+  "657": {
+    "name": "frogadier",
+    "cry": "frogadier.mp3"
+  },
+  "658": {
+    "name": "greninja",
+    "cry": "greninja.mp3"
+  },
+  "659": {
+    "name": "bunnelby",
+    "cry": "bunnelby.mp3"
+  },
+  "660": {
+    "name": "diggersby",
+    "cry": "diggersby.mp3"
+  },
+  "661": {
+    "name": "fletchling",
+    "cry": "fletchling.mp3"
+  },
+  "662": {
+    "name": "fletchinder",
+    "cry": "fletchinder.mp3"
+  },
+  "663": {
+    "name": "talonflame",
+    "cry": "talonflame.mp3"
+  },
+  "664": {
+    "name": "scatterbug",
+    "cry": "scatterbug.mp3"
+  },
+  "665": {
+    "name": "spewpa",
+    "cry": "spewpa.mp3"
+  },
+  "666": {
+    "name": "vivillon",
+    "cry": "vivillon.mp3"
+  },
+  "667": {
+    "name": "litleo",
+    "cry": "litleo.mp3"
+  },
+  "668": {
+    "name": "pyroar",
+    "cry": "pyroar.mp3"
+  },
+  "669": {
+    "name": "flabebe",
+    "cry": "flabebe.mp3"
+  },
+  "670": {
+    "name": "floette",
+    "cry": "floette.mp3"
+  },
+  "671": {
+    "name": "florges",
+    "cry": "florges.mp3"
+  },
+  "672": {
+    "name": "skiddo",
+    "cry": "skiddo.mp3"
+  },
+  "673": {
+    "name": "gogoat",
+    "cry": "gogoat.mp3"
+  },
+  "674": {
+    "name": "pancham",
+    "cry": "pancham.mp3"
+  },
+  "675": {
+    "name": "pangoro",
+    "cry": "pangoro.mp3"
+  },
+  "676": {
+    "name": "furfrou",
+    "cry": "furfrou.mp3"
+  },
+  "677": {
+    "name": "espurr",
+    "cry": "espurr.mp3"
+  },
+  "678": {
+    "name": "meowstic-male",
+    "cry": "meowstic.mp3"
+  },
+  "679": {
+    "name": "honedge",
+    "cry": "honedge.mp3"
+  },
+  "680": {
+    "name": "doublade",
+    "cry": "doublade.mp3"
+  },
+  "681": {
+    "name": "aegislash-shield",
+    "cry": "aegislash.mp3"
+  },
+  "682": {
+    "name": "spritzee",
+    "cry": "spritzee.mp3"
+  },
+  "683": {
+    "name": "aromatisse",
+    "cry": "aromatisse.mp3"
+  },
+  "684": {
+    "name": "swirlix",
+    "cry": "swirlix.mp3"
+  },
+  "685": {
+    "name": "slurpuff",
+    "cry": "slurpuff.mp3"
+  },
+  "686": {
+    "name": "inkay",
+    "cry": "inkay.mp3"
+  },
+  "687": {
+    "name": "malamar",
+    "cry": "malamar.mp3"
+  },
+  "688": {
+    "name": "binacle",
+    "cry": "binacle.mp3"
+  },
+  "689": {
+    "name": "barbaracle",
+    "cry": "barbaracle.mp3"
+  },
+  "690": {
+    "name": "skrelp",
+    "cry": "skrelp.mp3"
+  },
+  "691": {
+    "name": "dragalge",
+    "cry": "dragalge.mp3"
+  },
+  "692": {
+    "name": "clauncher",
+    "cry": "clauncher.mp3"
+  },
+  "693": {
+    "name": "clawitzer",
+    "cry": "clawitzer.mp3"
+  },
+  "694": {
+    "name": "helioptile",
+    "cry": "helioptile.mp3"
+  },
+  "695": {
+    "name": "heliolisk",
+    "cry": "heliolisk.mp3"
+  },
+  "696": {
+    "name": "tyrunt",
+    "cry": "tyrunt.mp3"
+  },
+  "697": {
+    "name": "tyrantrum",
+    "cry": "tyrantrum.mp3"
+  },
+  "698": {
+    "name": "amaura",
+    "cry": "amaura.mp3"
+  },
+  "699": {
+    "name": "aurorus",
+    "cry": "aurorus.mp3"
+  },
+  "700": {
+    "name": "sylveon",
+    "cry": "sylveon.mp3"
+  },
+  "701": {
+    "name": "hawlucha",
+    "cry": "hawlucha.mp3"
+  },
+  "702": {
+    "name": "dedenne",
+    "cry": "dedenne.mp3"
+  },
+  "703": {
+    "name": "carbink",
+    "cry": "carbink.mp3"
+  },
+  "704": {
+    "name": "goomy",
+    "cry": "goomy.mp3"
+  },
+  "705": {
+    "name": "sliggoo",
+    "cry": "sliggoo.mp3"
+  },
+  "706": {
+    "name": "goodra",
+    "cry": "goodra.mp3"
+  },
+  "707": {
+    "name": "klefki",
+    "cry": "klefki.mp3"
+  },
+  "708": {
+    "name": "phantump",
+    "cry": "phantump.mp3"
+  },
+  "709": {
+    "name": "trevenant",
+    "cry": "trevenant.mp3"
+  },
+  "710": {
+    "name": "pumpkaboo-average",
+    "cry": "pumpkaboo.mp3"
+  },
+  "711": {
+    "name": "gourgeist-average",
+    "cry": "gourgeist.mp3"
+  },
+  "712": {
+    "name": "bergmite",
+    "cry": "bergmite.mp3"
+  },
+  "713": {
+    "name": "avalugg",
+    "cry": "avalugg.mp3"
+  },
+  "714": {
+    "name": "noibat",
+    "cry": "noibat.mp3"
+  },
+  "715": {
+    "name": "noivern",
+    "cry": "noivern.mp3"
+  },
+  "716": {
+    "name": "xerneas",
+    "cry": "xerneas.mp3"
+  },
+  "717": {
+    "name": "yveltal",
+    "cry": "yveltal.mp3"
+  },
+  "718": {
+    "name": "zygarde-50",
+    "cry": "zygarde.mp3"
+  },
+  "719": {
+    "name": "diancie",
+    "cry": "diancie.mp3"
+  },
+  "720": {
+    "name": "hoopa",
+    "cry": "hoopa.mp3"
+  },
+  "721": {
+    "name": "volcanion",
+    "cry": "volcanion.mp3"
+  },
+  "722": {
+    "name": "rowlet",
+    "cry": "rowlet.mp3"
+  },
+  "723": {
+    "name": "dartrix",
+    "cry": "dartrix.mp3"
+  },
+  "724": {
+    "name": "decidueye",
+    "cry": "decidueye.mp3"
+  },
+  "725": {
+    "name": "litten",
+    "cry": "litten.mp3"
+  },
+  "726": {
+    "name": "torracat",
+    "cry": "torracat.mp3"
+  },
+  "727": {
+    "name": "incineroar",
+    "cry": "incineroar.mp3"
+  },
+  "728": {
+    "name": "popplio",
+    "cry": "popplio.mp3"
+  },
+  "729": {
+    "name": "brionne",
+    "cry": "brionne.mp3"
+  },
+  "730": {
+    "name": "primarina",
+    "cry": "primarina.mp3"
+  },
+  "731": {
+    "name": "pikipek",
+    "cry": "pikipek.mp3"
+  },
+  "732": {
+    "name": "trumbeak",
+    "cry": "trumbeak.mp3"
+  },
+  "733": {
+    "name": "toucannon",
+    "cry": "toucannon.mp3"
+  },
+  "734": {
+    "name": "yungoos",
+    "cry": "yungoos.mp3"
+  },
+  "735": {
+    "name": "gumshoos",
+    "cry": "gumshoos.mp3"
+  },
+  "736": {
+    "name": "grubbin",
+    "cry": "grubbin.mp3"
+  },
+  "737": {
+    "name": "charjabug",
+    "cry": "charjabug.mp3"
+  },
+  "738": {
+    "name": "vikavolt",
+    "cry": "vikavolt.mp3"
+  },
+  "739": {
+    "name": "crabrawler",
+    "cry": "crabrawler.mp3"
+  },
+  "740": {
+    "name": "crabominable",
+    "cry": "crabominable.mp3"
+  },
+  "741": {
+    "name": "oricorio-baile",
+    "cry": "oricorio.mp3"
+  },
+  "742": {
+    "name": "cutiefly",
+    "cry": "cutiefly.mp3"
+  },
+  "743": {
+    "name": "ribombee",
+    "cry": "ribombee.mp3"
+  },
+  "744": {
+    "name": "rockruff",
+    "cry": "rockruff.mp3"
+  },
+  "745": {
+    "name": "lycanroc-midday",
+    "cry": "lycanroc.mp3"
+  },
+  "746": {
+    "name": "wishiwashi-solo",
+    "cry": "wishiwashi.mp3"
+  },
+  "747": {
+    "name": "mareanie",
+    "cry": "mareanie.mp3"
+  },
+  "748": {
+    "name": "toxapex",
+    "cry": "toxapex.mp3"
+  },
+  "749": {
+    "name": "mudbray",
+    "cry": "mudbray.mp3"
+  },
+  "750": {
+    "name": "mudsdale",
+    "cry": "mudsdale.mp3"
+  },
+  "751": {
+    "name": "dewpider",
+    "cry": "dewpider.mp3"
+  },
+  "752": {
+    "name": "araquanid",
+    "cry": "araquanid.mp3"
+  },
+  "753": {
+    "name": "fomantis",
+    "cry": "fomantis.mp3"
+  },
+  "754": {
+    "name": "lurantis",
+    "cry": "lurantis.mp3"
+  },
+  "755": {
+    "name": "morelull",
+    "cry": "morelull.mp3"
+  },
+  "756": {
+    "name": "shiinotic",
+    "cry": "shiinotic.mp3"
+  },
+  "757": {
+    "name": "salandit",
+    "cry": "salandit.mp3"
+  },
+  "758": {
+    "name": "salazzle",
+    "cry": "salazzle.mp3"
+  },
+  "759": {
+    "name": "stufful",
+    "cry": "stufful.mp3"
+  },
+  "760": {
+    "name": "bewear",
+    "cry": "bewear.mp3"
+  },
+  "761": {
+    "name": "bounsweet",
+    "cry": "bounsweet.mp3"
+  },
+  "762": {
+    "name": "steenee",
+    "cry": "steenee.mp3"
+  },
+  "763": {
+    "name": "tsareena",
+    "cry": "tsareena.mp3"
+  },
+  "764": {
+    "name": "comfey",
+    "cry": "comfey.mp3"
+  },
+  "765": {
+    "name": "oranguru",
+    "cry": "oranguru.mp3"
+  },
+  "766": {
+    "name": "passimian",
+    "cry": "passimian.mp3"
+  },
+  "767": {
+    "name": "wimpod",
+    "cry": "wimpod.mp3"
+  },
+  "768": {
+    "name": "golisopod",
+    "cry": "golisopod.mp3"
+  },
+  "769": {
+    "name": "sandygast",
+    "cry": "sandygast.mp3"
+  },
+  "770": {
+    "name": "palossand",
+    "cry": "palossand.mp3"
+  },
+  "771": {
+    "name": "pyukumuku",
+    "cry": "pyukumuku.mp3"
+  },
+  "772": {
+    "name": "type-null",
+    "cry": "typenull.mp3"
+  },
+  "773": {
+    "name": "silvally",
+    "cry": "silvally.mp3"
+  },
+  "774": {
+    "name": "minior-red-meteor",
+    "cry": "minior.mp3"
+  },
+  "775": {
+    "name": "komala",
+    "cry": "komala.mp3"
+  },
+  "776": {
+    "name": "turtonator",
+    "cry": "turtonator.mp3"
+  },
+  "777": {
+    "name": "togedemaru",
+    "cry": "togedemaru.mp3"
+  },
+  "778": {
+    "name": "mimikyu-disguised",
+    "cry": "mimikyu.mp3"
+  },
+  "779": {
+    "name": "bruxish",
+    "cry": "bruxish.mp3"
+  },
+  "780": {
+    "name": "drampa",
+    "cry": "drampa.mp3"
+  },
+  "781": {
+    "name": "dhelmise",
+    "cry": "dhelmise.mp3"
+  },
+  "782": {
+    "name": "jangmo-o",
+    "cry": "jangmoo.mp3"
+  },
+  "783": {
+    "name": "hakamo-o",
+    "cry": "hakamoo.mp3"
+  },
+  "784": {
+    "name": "kommo-o",
+    "cry": "kommoo.mp3"
+  },
+  "785": {
+    "name": "tapu-koko",
+    "cry": "tapukoko.mp3"
+  },
+  "786": {
+    "name": "tapu-lele",
+    "cry": "tapulele.mp3"
+  },
+  "787": {
+    "name": "tapu-bulu",
+    "cry": "tapubulu.mp3"
+  },
+  "788": {
+    "name": "tapu-fini",
+    "cry": "tapufini.mp3"
+  },
+  "789": {
+    "name": "cosmog",
+    "cry": "cosmog.mp3"
+  },
+  "790": {
+    "name": "cosmoem",
+    "cry": "cosmoem.mp3"
+  },
+  "791": {
+    "name": "solgaleo",
+    "cry": "solgaleo.mp3"
+  },
+  "792": {
+    "name": "lunala",
+    "cry": "lunala.mp3"
+  },
+  "793": {
+    "name": "nihilego",
+    "cry": "nihilego.mp3"
+  },
+  "794": {
+    "name": "buzzwole",
+    "cry": "buzzwole.mp3"
+  },
+  "795": {
+    "name": "pheromosa",
+    "cry": "pheromosa.mp3"
+  },
+  "796": {
+    "name": "xurkitree",
+    "cry": "xurkitree.mp3"
+  },
+  "797": {
+    "name": "celesteela",
+    "cry": "celesteela.mp3"
+  },
+  "798": {
+    "name": "kartana",
+    "cry": "kartana.mp3"
+  },
+  "799": {
+    "name": "guzzlord",
+    "cry": "guzzlord.mp3"
+  },
+  "800": {
+    "name": "necrozma",
+    "cry": "necrozma.mp3"
+  },
+  "801": {
+    "name": "magearna",
+    "cry": "magearna.mp3"
+  },
+  "802": {
+    "name": "marshadow",
+    "cry": "marshadow.mp3"
+  },
+  "803": {
+    "name": "poipole",
+    "cry": "poipole.mp3"
+  },
+  "804": {
+    "name": "naganadel",
+    "cry": "naganadel.mp3"
+  },
+  "805": {
+    "name": "stakataka",
+    "cry": "stakataka.mp3"
+  },
+  "806": {
+    "name": "blacephalon",
+    "cry": "blacephalon.mp3"
+  },
+  "807": {
+    "name": "zeraora",
+    "cry": "zeraora.mp3"
+  },
+  "808": {
+    "name": "meltan",
+    "cry": "meltan.mp3"
+  },
+  "809": {
+    "name": "melmetal",
+    "cry": "melmetal.mp3"
+  },
+  "810": {
+    "name": "grookey",
+    "cry": "grookey.mp3"
+  },
+  "811": {
+    "name": "thwackey",
+    "cry": "thwackey.mp3"
+  },
+  "812": {
+    "name": "rillaboom",
+    "cry": "rillaboom.mp3"
+  },
+  "813": {
+    "name": "scorbunny",
+    "cry": "scorbunny.mp3"
+  },
+  "814": {
+    "name": "raboot",
+    "cry": "raboot.mp3"
+  },
+  "815": {
+    "name": "cinderace",
+    "cry": "cinderace.mp3"
+  },
+  "816": {
+    "name": "sobble",
+    "cry": "sobble.mp3"
+  },
+  "817": {
+    "name": "drizzile",
+    "cry": "drizzile.mp3"
+  },
+  "818": {
+    "name": "inteleon",
+    "cry": "inteleon.mp3"
+  },
+  "819": {
+    "name": "skwovet",
+    "cry": "skwovet.mp3"
+  },
+  "820": {
+    "name": "greedent",
+    "cry": "greedent.mp3"
+  },
+  "821": {
+    "name": "rookidee",
+    "cry": "rookidee.mp3"
+  },
+  "822": {
+    "name": "corvisquire",
+    "cry": "corvisquire.mp3"
+  },
+  "823": {
+    "name": "corviknight",
+    "cry": "corviknight.mp3"
+  },
+  "824": {
+    "name": "blipbug",
+    "cry": "blipbug.mp3"
+  },
+  "825": {
+    "name": "dottler",
+    "cry": "dottler.mp3"
+  },
+  "826": {
+    "name": "orbeetle",
+    "cry": "orbeetle.mp3"
+  },
+  "827": {
+    "name": "nickit",
+    "cry": "nickit.mp3"
+  },
+  "828": {
+    "name": "thievul",
+    "cry": "thievul.mp3"
+  },
+  "829": {
+    "name": "gossifleur",
+    "cry": "gossifleur.mp3"
+  },
+  "830": {
+    "name": "eldegoss",
+    "cry": "eldegoss.mp3"
+  },
+  "831": {
+    "name": "wooloo",
+    "cry": "wooloo.mp3"
+  },
+  "832": {
+    "name": "dubwool",
+    "cry": "dubwool.mp3"
+  },
+  "833": {
+    "name": "chewtle",
+    "cry": "chewtle.mp3"
+  },
+  "834": {
+    "name": "drednaw",
+    "cry": "drednaw.mp3"
+  },
+  "835": {
+    "name": "yamper",
+    "cry": "yamper.mp3"
+  },
+  "836": {
+    "name": "boltund",
+    "cry": "boltund.mp3"
+  },
+  "837": {
+    "name": "rolycoly",
+    "cry": "rolycoly.mp3"
+  },
+  "838": {
+    "name": "carkol",
+    "cry": "carkol.mp3"
+  },
+  "839": {
+    "name": "coalossal",
+    "cry": "coalossal.mp3"
+  },
+  "840": {
+    "name": "applin",
+    "cry": "applin.mp3"
+  },
+  "841": {
+    "name": "flapple",
+    "cry": "flapple.mp3"
+  },
+  "842": {
+    "name": "appletun",
+    "cry": "appletun.mp3"
+  },
+  "843": {
+    "name": "silicobra",
+    "cry": "silicobra.mp3"
+  },
+  "844": {
+    "name": "sandaconda",
+    "cry": "sandaconda.mp3"
+  },
+  "845": {
+    "name": "cramorant",
+    "cry": "cramorant.mp3"
+  },
+  "846": {
+    "name": "arrokuda",
+    "cry": "arrokuda.mp3"
+  },
+  "847": {
+    "name": "barraskewda",
+    "cry": "barraskewda.mp3"
+  },
+  "848": {
+    "name": "toxel",
+    "cry": "toxel.mp3"
+  },
+  "849": {
+    "name": "toxtricity-amped",
+    "cry": "toxtricity.mp3"
+  },
+  "850": {
+    "name": "sizzlipede",
+    "cry": "sizzlipede.mp3"
+  },
+  "851": {
+    "name": "centiskorch",
+    "cry": "centiskorch.mp3"
+  },
+  "852": {
+    "name": "clobbopus",
+    "cry": "clobbopus.mp3"
+  },
+  "853": {
+    "name": "grapploct",
+    "cry": "grapploct.mp3"
+  },
+  "854": {
+    "name": "sinistea",
+    "cry": "sinistea.mp3"
+  },
+  "855": {
+    "name": "polteageist",
+    "cry": "polteageist.mp3"
+  },
+  "856": {
+    "name": "hatenna",
+    "cry": "hatenna.mp3"
+  },
+  "857": {
+    "name": "hattrem",
+    "cry": "hattrem.mp3"
+  },
+  "858": {
+    "name": "hatterene",
+    "cry": "hatterene.mp3"
+  },
+  "859": {
+    "name": "impidimp",
+    "cry": "impidimp.mp3"
+  },
+  "860": {
+    "name": "morgrem",
+    "cry": "morgrem.mp3"
+  },
+  "861": {
+    "name": "grimmsnarl",
+    "cry": "grimmsnarl.mp3"
+  },
+  "862": {
+    "name": "obstagoon",
+    "cry": "obstagoon.mp3"
+  },
+  "863": {
+    "name": "perrserker",
+    "cry": "perrserker.mp3"
+  },
+  "864": {
+    "name": "cursola",
+    "cry": "cursola.mp3"
+  },
+  "865": {
+    "name": "sirfetchd",
+    "cry": "sirfetchd.mp3"
+  },
+  "866": {
+    "name": "mr-rime",
+    "cry": "mrrime.mp3"
+  },
+  "867": {
+    "name": "runerigus",
+    "cry": "runerigus.mp3"
+  },
+  "868": {
+    "name": "milcery",
+    "cry": "milcery.mp3"
+  },
+  "869": {
+    "name": "alcremie",
+    "cry": "alcremie.mp3"
+  },
+  "870": {
+    "name": "falinks",
+    "cry": "falinks.mp3"
+  },
+  "871": {
+    "name": "pincurchin",
+    "cry": "pincurchin.mp3"
+  },
+  "872": {
+    "name": "snom",
+    "cry": "snom.mp3"
+  },
+  "873": {
+    "name": "frosmoth",
+    "cry": "frosmoth.mp3"
+  },
+  "874": {
+    "name": "stonjourner",
+    "cry": "stonjourner.mp3"
+  },
+  "875": {
+    "name": "eiscue-ice",
+    "cry": "eiscue.mp3"
+  },
+  "876": {
+    "name": "indeedee-male",
+    "cry": "indeedee.mp3"
+  },
+  "877": {
+    "name": "morpeko-full-belly",
+    "cry": "morpeko.mp3"
+  },
+  "878": {
+    "name": "cufant",
+    "cry": "cufant.mp3"
+  },
+  "879": {
+    "name": "copperajah",
+    "cry": "copperajah.mp3"
+  },
+  "880": {
+    "name": "dracozolt",
+    "cry": "dracozolt.mp3"
+  },
+  "881": {
+    "name": "arctozolt",
+    "cry": "arctozolt.mp3"
+  },
+  "882": {
+    "name": "dracovish",
+    "cry": "dracovish.mp3"
+  },
+  "883": {
+    "name": "arctovish",
+    "cry": "arctovish.mp3"
+  },
+  "884": {
+    "name": "duraludon",
+    "cry": "duraludon.mp3"
+  },
+  "885": {
+    "name": "dreepy",
+    "cry": "dreepy.mp3"
+  },
+  "886": {
+    "name": "drakloak",
+    "cry": "drakloak.mp3"
+  },
+  "887": {
+    "name": "dragapult",
+    "cry": "dragapult.mp3"
+  },
+  "888": {
+    "name": "zacian",
+    "cry": "zacian.mp3"
+  },
+  "889": {
+    "name": "zamazenta",
+    "cry": "zamazenta.mp3"
+  },
+  "890": {
+    "name": "eternatus",
+    "cry": "eternatus.mp3"
+  },
+  "891": {
+    "name": "kubfu",
+    "cry": "kubfu.mp3"
+  },
+  "892": {
+    "name": "urshifu-single-strike",
+    "cry": "urshifu.mp3"
+  },
+  "893": {
+    "name": "zarude",
+    "cry": "zarude.mp3"
+  },
+  "894": {
+    "name": "regieleki",
+    "cry": "regieleki.mp3"
+  },
+  "895": {
+    "name": "regidrago",
+    "cry": "regidrago.mp3"
+  },
+  "896": {
+    "name": "glastrier",
+    "cry": "glastrier.mp3"
+  },
+  "897": {
+    "name": "spectrier",
+    "cry": "spectrier.mp3"
+  },
+  "898": {
+    "name": "calyrex",
+    "cry": "calyrex.mp3"
+  },
+  "899": {
+    "name": "wyrdeer",
+    "cry": "wyrdeer.mp3"
+  },
+  "900": {
+    "name": "kleavor",
+    "cry": "kleavor.mp3"
+  },
+  "901": {
+    "name": "ursaluna",
+    "cry": "ursaluna.mp3"
+  },
+  "902": {
+    "name": "basculegion-male",
+    "cry": "basculegion.mp3"
+  },
+  "903": {
+    "name": "sneasler",
+    "cry": "sneasler.mp3"
+  },
+  "904": {
+    "name": "overqwil",
+    "cry": "overqwil.mp3"
+  },
+  "905": {
+    "name": "enamorus-incarnate",
+    "cry": "enamorus.mp3"
+  },
+  "906": {
+    "name": "sprigatito",
+    "cry": "sprigatito.mp3"
+  },
+  "907": {
+    "name": "floragato",
+    "cry": "floragato.mp3"
+  },
+  "908": {
+    "name": "meowscarada",
+    "cry": "meowscarada.mp3"
+  },
+  "909": {
+    "name": "fuecoco",
+    "cry": "fuecoco.mp3"
+  },
+  "910": {
+    "name": "crocalor",
+    "cry": "crocalor.mp3"
+  },
+  "911": {
+    "name": "skeledirge",
+    "cry": "skeledirge.mp3"
+  },
+  "912": {
+    "name": "quaxly",
+    "cry": "quaxly.mp3"
+  },
+  "913": {
+    "name": "quaxwell",
+    "cry": "quaxwell.mp3"
+  },
+  "914": {
+    "name": "quaquaval",
+    "cry": "quaquaval.mp3"
+  },
+  "915": {
+    "name": "lechonk",
+    "cry": "lechonk.mp3"
+  },
+  "916": {
+    "name": "oinkologne-male",
+    "cry": "oinkologne.mp3"
+  },
+  "917": {
+    "name": "tarountula",
+    "cry": "tarountula.mp3"
+  },
+  "918": {
+    "name": "spidops",
+    "cry": "spidops.mp3"
+  },
+  "919": {
+    "name": "nymble",
+    "cry": "nymble.mp3"
+  },
+  "920": {
+    "name": "lokix",
+    "cry": "lokix.mp3"
+  },
+  "921": {
+    "name": "pawmi",
+    "cry": "pawmi.mp3"
+  },
+  "922": {
+    "name": "pawmo",
+    "cry": "pawmo.mp3"
+  },
+  "923": {
+    "name": "pawmot",
+    "cry": "pawmot.mp3"
+  },
+  "924": {
+    "name": "tandemaus",
+    "cry": "tandemaus.mp3"
+  },
+  "925": {
+    "name": "maushold-family-of-four",
+    "cry": "maushold-four.mp3"
+  },
+  "926": {
+    "name": "fidough",
+    "cry": "fidough.mp3"
+  },
+  "927": {
+    "name": "dachsbun",
+    "cry": "dachsbun.mp3"
+  },
+  "928": {
+    "name": "smoliv",
+    "cry": "smoliv.mp3"
+  },
+  "929": {
+    "name": "dolliv",
+    "cry": "dolliv.mp3"
+  },
+  "930": {
+    "name": "arboliva",
+    "cry": "arboliva.mp3"
+  },
+  "931": {
+    "name": "squawkabilly-green-plumage",
+    "cry": "squawkabilly.mp3"
+  },
+  "932": {
+    "name": "nacli",
+    "cry": "nacli.mp3"
+  },
+  "933": {
+    "name": "naclstack",
+    "cry": "naclstack.mp3"
+  },
+  "934": {
+    "name": "garganacl",
+    "cry": "garganacl.mp3"
+  },
+  "935": {
+    "name": "charcadet",
+    "cry": "charcadet.mp3"
+  },
+  "936": {
+    "name": "armarouge",
+    "cry": "armarouge.mp3"
+  },
+  "937": {
+    "name": "ceruledge",
+    "cry": "ceruledge.mp3"
+  },
+  "938": {
+    "name": "tadbulb",
+    "cry": "tadbulb.mp3"
+  },
+  "939": {
+    "name": "bellibolt",
+    "cry": "bellibolt.mp3"
+  },
+  "940": {
+    "name": "wattrel",
+    "cry": "wattrel.mp3"
+  },
+  "941": {
+    "name": "kilowattrel",
+    "cry": "kilowattrel.mp3"
+  },
+  "942": {
+    "name": "maschiff",
+    "cry": "maschiff.mp3"
+  },
+  "943": {
+    "name": "mabosstiff",
+    "cry": "mabosstiff.mp3"
+  },
+  "944": {
+    "name": "shroodle",
+    "cry": "shroodle.mp3"
+  },
+  "945": {
+    "name": "grafaiai",
+    "cry": "grafaiai.mp3"
+  },
+  "946": {
+    "name": "bramblin",
+    "cry": "bramblin.mp3"
+  },
+  "947": {
+    "name": "brambleghast",
+    "cry": "brambleghast.mp3"
+  },
+  "948": {
+    "name": "toedscool",
+    "cry": "toedscool.mp3"
+  },
+  "949": {
+    "name": "toedscruel",
+    "cry": "toedscruel.mp3"
+  },
+  "950": {
+    "name": "klawf",
+    "cry": "klawf.mp3"
+  },
+  "951": {
+    "name": "capsakid",
+    "cry": "capsakid.mp3"
+  },
+  "952": {
+    "name": "scovillain",
+    "cry": "scovillain.mp3"
+  },
+  "953": {
+    "name": "rellor",
+    "cry": "rellor.mp3"
+  },
+  "954": {
+    "name": "rabsca",
+    "cry": "rabsca.mp3"
+  },
+  "955": {
+    "name": "flittle",
+    "cry": "flittle.mp3"
+  },
+  "956": {
+    "name": "espathra",
+    "cry": "espathra.mp3"
+  },
+  "957": {
+    "name": "tinkatink",
+    "cry": "tinkatink.mp3"
+  },
+  "958": {
+    "name": "tinkatuff",
+    "cry": "tinkatuff.mp3"
+  },
+  "959": {
+    "name": "tinkaton",
+    "cry": "tinkaton.mp3"
+  },
+  "960": {
+    "name": "wiglett",
+    "cry": "wiglett.mp3"
+  },
+  "961": {
+    "name": "wugtrio",
+    "cry": "wugtrio.mp3"
+  },
+  "962": {
+    "name": "bombirdier",
+    "cry": "bombirdier.mp3"
+  },
+  "963": {
+    "name": "finizen",
+    "cry": "finizen.mp3"
+  },
+  "964": {
+    "name": "palafin-zero",
+    "cry": "palafin.mp3"
+  },
+  "965": {
+    "name": "varoom",
+    "cry": "varoom.mp3"
+  },
+  "966": {
+    "name": "revavroom",
+    "cry": "revavroom.mp3"
+  },
+  "967": {
+    "name": "cyclizar",
+    "cry": "cyclizar.mp3"
+  },
+  "968": {
+    "name": "orthworm",
+    "cry": "orthworm.mp3"
+  },
+  "969": {
+    "name": "glimmet",
+    "cry": "glimmet.mp3"
+  },
+  "970": {
+    "name": "glimmora",
+    "cry": "glimmora.mp3"
+  },
+  "971": {
+    "name": "greavard",
+    "cry": "greavard.mp3"
+  },
+  "972": {
+    "name": "houndstone",
+    "cry": "houndstone.mp3"
+  },
+  "973": {
+    "name": "flamigo",
+    "cry": "flamigo.mp3"
+  },
+  "974": {
+    "name": "cetoddle",
+    "cry": "cetoddle.mp3"
+  },
+  "975": {
+    "name": "cetitan",
+    "cry": "cetitan.mp3"
+  },
+  "976": {
+    "name": "veluza",
+    "cry": "veluza.mp3"
+  },
+  "977": {
+    "name": "dondozo",
+    "cry": "dondozo.mp3"
+  },
+  "978": {
+    "name": "tatsugiri-curly",
+    "cry": "tatsugiri.mp3"
+  },
+  "979": {
+    "name": "annihilape",
+    "cry": "annihilape.mp3"
+  },
+  "980": {
+    "name": "clodsire",
+    "cry": "clodsire.mp3"
+  },
+  "981": {
+    "name": "farigiraf",
+    "cry": "farigiraf.mp3"
+  },
+  "982": {
+    "name": "dudunsparce-two-segment",
+    "cry": "dudunsparce.mp3"
+  },
+  "983": {
+    "name": "kingambit",
+    "cry": "kingambit.mp3"
+  },
+  "984": {
+    "name": "great-tusk",
+    "cry": "greattusk.mp3"
+  },
+  "985": {
+    "name": "scream-tail",
+    "cry": "screamtail.mp3"
+  },
+  "986": {
+    "name": "brute-bonnet",
+    "cry": "brutebonnet.mp3"
+  },
+  "987": {
+    "name": "flutter-mane",
+    "cry": "fluttermane.mp3"
+  },
+  "988": {
+    "name": "slither-wing",
+    "cry": "slitherwing.mp3"
+  },
+  "989": {
+    "name": "sandy-shocks",
+    "cry": "sandyshocks.mp3"
+  },
+  "990": {
+    "name": "iron-treads",
+    "cry": "irontreads.mp3"
+  },
+  "991": {
+    "name": "iron-bundle",
+    "cry": "ironbundle.mp3"
+  },
+  "992": {
+    "name": "iron-hands",
+    "cry": "ironhands.mp3"
+  },
+  "993": {
+    "name": "iron-jugulis",
+    "cry": "ironjugulis.mp3"
+  },
+  "994": {
+    "name": "iron-moth",
+    "cry": "ironmoth.mp3"
+  },
+  "995": {
+    "name": "iron-thorns",
+    "cry": "ironthorns.mp3"
+  },
+  "996": {
+    "name": "frigibax",
+    "cry": "frigibax.mp3"
+  },
+  "997": {
+    "name": "arctibax",
+    "cry": "arctibax.mp3"
+  },
+  "998": {
+    "name": "baxcalibur",
+    "cry": "baxcalibur.mp3"
+  },
+  "999": {
+    "name": "gimmighoul",
+    "cry": "gimmighoul.mp3"
+  },
+  "1000": {
+    "name": "gholdengo",
+    "cry": "gholdengo.mp3"
+  },
+  "1001": {
+    "name": "wo-chien",
+    "cry": "wochien.mp3"
+  },
+  "1002": {
+    "name": "chien-pao",
+    "cry": "chienpao.mp3"
+  },
+  "1003": {
+    "name": "ting-lu",
+    "cry": "tinglu.mp3"
+  },
+  "1004": {
+    "name": "chi-yu",
+    "cry": "chiyu.mp3"
+  },
+  "1005": {
+    "name": "roaring-moon",
+    "cry": "roaringmoon.mp3"
+  },
+  "1006": {
+    "name": "iron-valiant",
+    "cry": "ironvaliant.mp3"
+  },
+  "1007": {
+    "name": "koraidon",
+    "cry": "koraidon.mp3"
+  },
+  "1008": {
+    "name": "miraidon",
+    "cry": "miraidon.mp3"
+  },
+  "1009": {
+    "name": "walking-wake",
+    "cry": "walkingwake.mp3"
+  },
+  "1010": {
+    "name": "iron-leaves",
+    "cry": "ironleaves.mp3"
+  },
+  "1011": {
+    "name": "dipplin",
+    "cry": "dipplin.mp3"
+  },
+  "1012": {
+    "name": "poltchageist",
+    "cry": "poltchageist.mp3"
+  },
+  "1013": {
+    "name": "sinistcha",
+    "cry": "sinistcha.mp3"
+  },
+  "1014": {
+    "name": "okidogi",
+    "cry": "okidogi.mp3"
+  },
+  "1015": {
+    "name": "munkidori",
+    "cry": "munkidori.mp3"
+  },
+  "1016": {
+    "name": "fezandipiti",
+    "cry": "fezandipiti.mp3"
+  },
+  "1017": {
+    "name": "ogerpon",
+    "cry": "ogerpon.mp3"
+  },
+  "1018": {
+    "name": "archaludon",
+    "cry": "archaludon.mp3"
+  },
+  "1019": {
+    "name": "hydrapple",
+    "cry": "hydrapple.mp3"
+  },
+  "1020": {
+    "name": "gouging-fire",
+    "cry": "gougingfire.mp3"
+  },
+  "1021": {
+    "name": "raging-bolt",
+    "cry": "ragingbolt.mp3"
+  },
+  "1022": {
+    "name": "iron-boulder",
+    "cry": "ironboulder.mp3"
+  },
+  "1023": {
+    "name": "iron-crown",
+    "cry": "ironcrown.mp3"
+  },
+  "1024": {
+    "name": "terapagos",
+    "cry": "terapagos.mp3"
+  },
+  "1025": {
+    "name": "pecharunt",
+    "cry": "pecharunt.mp3"
+  }
+}

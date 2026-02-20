@@ -8,6 +8,7 @@
 import type { DobbleDeck, Symbol as DobbleSymbol } from "../dobble/types";
 import { renderCard } from "../dobble/renderer";
 import { shuffle } from "../dobble/generator";
+import { playCry, preloadCryMap } from "../pokemon/cries";
 
 export interface GameState {
   deck: DobbleDeck;
@@ -26,6 +27,57 @@ export function createGameUI(
   onExit: () => void,
 ): HTMLElement {
   const pile = shuffle([...deck.cards]);
+  preloadCryMap();
+
+  // ── Nudge timer ────────────────────────────────────────────────────────────
+  // After NUDGE_BASE_MS with no match, pulses a card and plays its Pokémon cry.
+  // Each subsequent nudge in the same round shortens the interval (min 5s).
+  const NUDGE_BASE_MS = 10_000;
+  let nudgeTimeout: ReturnType<typeof setTimeout> | null = null;
+  let nudgeInterval = NUDGE_BASE_MS;
+  let nudgeCount = 0;
+
+  function clearNudge() {
+    if (nudgeTimeout !== null) {
+      clearTimeout(nudgeTimeout);
+      nudgeTimeout = null;
+    }
+  }
+
+  function scheduleNudge(cardA: number[], matchId: number, wrapA: HTMLElement) {
+    clearNudge();
+    nudgeTimeout = setTimeout(async () => {
+      // Always nudge the player's card at the matching symbol
+      const symbolIndex = cardA.indexOf(matchId);
+      const pokemonName = symbols[matchId].label;
+
+      // Find the <g class="dobble-symbol"> for the matching symbol and animate it
+      const svg = wrapA.querySelector(".dobble-card");
+      const symbolEls = svg?.querySelectorAll(".dobble-symbol");
+      const symEl = symbolEls?.[symbolIndex] as SVGGElement | undefined;
+      if (symEl) {
+        symEl.classList.add("symbol-nudge");
+        symEl.addEventListener(
+          "animationend",
+          function handler() {
+            symEl.classList.remove("symbol-nudge");
+            symEl.removeEventListener("animationend", handler);
+          },
+          { once: true },
+        );
+      }
+
+      nudgeCount++;
+      await playCry(pokemonName);
+
+      // Shorten next interval: subtract ~1s, jitter ±2s, floor at 5s
+      nudgeInterval = Math.max(
+        5_000,
+        nudgeInterval - 1_000 + (Math.random() * 4_000 - 2_000),
+      );
+      scheduleNudge(cardA, matchId, wrapA);
+    }, nudgeInterval);
+  }
 
   const state: GameState = {
     deck,
@@ -56,6 +108,7 @@ export function createGameUI(
   exitBtn.textContent = "✕ Exit";
   exitBtn.addEventListener("click", () => {
     clearInterval(timerInterval);
+    clearNudge();
     onExit();
   });
 
@@ -84,6 +137,8 @@ export function createGameUI(
 
   // ── Render helper ─────────────────────────────────────────────────────────
   function renderRound() {
+    clearNudge();
+    nudgeInterval = NUDGE_BASE_MS;
     cardsArea.innerHTML = "";
     msgEl.classList.add("hidden");
 
@@ -99,6 +154,7 @@ export function createGameUI(
         <h2>🎉 Deck Complete!</h2>
         <p>Score: <strong>${state.score}</strong></p>
         <p>Time: <strong>${m}:${s}</strong></p>
+        <p>Cries: <strong>${nudgeCount}</strong></p>
         <button class="btn-primary" id="play-again">Play Again</button>
         <button class="btn-secondary" id="game-exit">Change Deck</button>
       `;
@@ -109,6 +165,7 @@ export function createGameUI(
         state.score = 0;
         state.startTime = Date.now();
         state.elapsed = 0;
+        nudgeCount = 0;
         scoreEl.textContent = "Score: 0";
         renderRound();
       });
@@ -141,19 +198,22 @@ export function createGameUI(
     }
 
     const svgA = renderCard(resolveCard(cardA, symbols), {
-      size: cardSize(),
+      size: 600,
       onSymbolClick: handleClick,
     });
     const svgB = renderCard(resolveCard(cardB, symbols), {
-      size: cardSize(),
-      onSymbolClick: handleClick,
+      size: 600,
     });
 
     const wrapA = cardWrapper("Your card");
-    const wrapB = cardWrapper("Top of pile");
+    const wrapB = cardWrapper("Top of pile", "card-wrapper--pile");
     wrapA.appendChild(svgA);
     wrapB.appendChild(svgB);
-    cardsArea.append(wrapA, wrapB);
+    // Pile on top, your card on bottom
+    cardsArea.append(wrapB, wrapA);
+
+    // Start nudge timer for this round
+    scheduleNudge(cardA, matchId, wrapA);
   }
 
   function showFlash(text: string, success: boolean) {
@@ -217,19 +277,12 @@ function resolveCard(
   return cardSymbolIds.map((id) => symbols[id]);
 }
 
-function cardWrapper(label: string): HTMLElement {
+function cardWrapper(label: string, extraClass?: string): HTMLElement {
   const div = document.createElement("div");
-  div.className = "card-wrapper";
+  div.className = ["card-wrapper", extraClass].filter(Boolean).join(" ");
   const lbl = document.createElement("p");
   lbl.className = "card-label";
   lbl.textContent = label;
   div.appendChild(lbl);
   return div;
-}
-
-function cardSize(): number {
-  const vw = window.innerWidth;
-  if (vw < 480) return Math.min(vw - 32, 280);
-  if (vw < 768) return 300;
-  return 360;
 }

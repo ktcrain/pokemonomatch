@@ -110,10 +110,6 @@
         "height": "9’ 10",
         "weight": "110.2 lbs"
       }
-    },
-    "backButton": {
-      "label": "Back",
-      "ariaLabel": "Back"
     }
   }
 }

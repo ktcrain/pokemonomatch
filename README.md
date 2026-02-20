@@ -8,8 +8,17 @@ Let's use vite for the base with TypeScript.
 
 ## Output
 
-TODO Screenshot Here
+Play the [Demo](http://pokemonomatch.com/) at [PokeMonoMatch.com`](http://pokemonomatch.com/)
 
 ## Reference
 
-* [Pokémon types & type chart](https://pokemondb.net/type)
+* Offical Pokémon Pokédex [Pokédex | Pokemon.com](https://www.pokemon.com/us/pokedex)
+* Pokémon Metadata [Pokémon types & type chart](https://pokemondb.net/type)
+* Audio/SFX from [Pokémon Showdown! battle simulator /audio/ - Showdown!](https://play.pokemonshowdown.com/audio/)
+
+## Notes
+
+### CloudFront
+
+* Distribution Domain: `dbzbm4j5gek4k.cloudfront.net`
+* S3 Origin: `pokemonomatch.s3.us-east-1.amazonaws.com`
